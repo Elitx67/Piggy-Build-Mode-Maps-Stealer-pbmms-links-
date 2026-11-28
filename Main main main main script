@@ -14,7 +14,7 @@ if makefolder then pcall(function() makefolder("PiggyMaps") end) end
 
 local LANG = {
     English = {
-        ["AUTOBUILD"]="AUTOBUILD",["SELECT MAP"]="SELECT MAP",["PREVIEW LOCAL"]="PREVIEW LOCAL",["UPLOAD SERVER"]="UPLOAD SERVER",["CLEAR"]="CLEAR",["MOVE"]="MOVE",["ROTATE"]="ROTATE",["Status: Idle"]="Status: Idle",["Move Snap"]="Move Snap",["Angle Snap (deg)"]="Angle Snap (deg)",["SETTINGS"]="SETTINGS",["FILE MANAGER"]="FILE MANAGER",["SAVE MAP"]="SAVE MAP",["CANCEL"]="CANCEL",["FORMAT: NEW VERSION"]="FORMAT: NEW VERSION",["FORMAT: OLD VERSION"]="FORMAT: OLD VERSION",["ZONE EDITOR"]="ZONE EDITOR",["SPAWN ZONE"]="SPAWN ZONE",["TP ZONE TO ME"]="TP ZONE TO ME",["RESIZE BOX"]="RESIZE BOX",["SAVE AREA"]="SAVE AREA",["CLEAR BOX"]="CLEAR BOX",["INSTANT SAVE ALL"]="INSTANT SAVE ALL",["DUMP BLOCKS"]="DUMP BLOCKS",["Disable invisible blocks"]="Disable invisible blocks",["Dont Build InvBlocks"]="Don't Build Invisible Blocks",["Save InvLights?"]="Save InvLights?",["Load InvLights?"]="Load InvLights?",["Auto-clear preview"]="Auto-clear preview",["Show warnings"]="Show warnings",["Preview transparency"]="Preview transparency",["Search timeout (s)"]="Search timeout (s)",["Build speed (s)"]="Build speed (s)",["Language"]="Language",["CLOSE"]="CLOSE",["Reset settings"]="Reset settings",["CREDITS AND LINKS"]="CREDITS AND LINKS",["ON"]="ON",["OFF"]="OFF",["hide"]="hide",["show"]="show",["Spawn zone first!"]="Spawn zone first!",["Resize Active"]="Resize Active",["Preview Loaded"]="Preview Loaded",["File not found"]="File not found",["Error: No preview active"]="Error: No preview active",["Error: Remotes not found"]="Error: Remotes not found",["No data to upload"]="No data to upload",["Upload Cancelled by user"]="Upload Cancelled by user",["Upload Finished"]="Upload Finished",["Saved: "]="Saved: ",["parts (size: "]="parts (size: ",["KB)"]="KB)",["Error saving file. Try again."]="Error saving file. Try again.",["Blocks: "]="Blocks: ",[" (fails: "]=" (fails: ",["Settings reset"]="Settings reset",["Skipped invisible blocks"]="Skipped invisible blocks",["Resize handles hidden"]="Resize handles hidden",["Resize handles shown"]="Resize handles shown",["Blocks in file:"]="Blocks in file:",["Instant Save Complete"]="Instant Save Complete",["Size: "]="Size: ",
+        ["AUTOBUILD"]="AUTOBUILD",["SELECT MAP"]="SELECT MAP",["PREVIEW LOCAL"]="PREVIEW LOCAL",["UPLOAD SERVER"]="UPLOAD SERVER",["CLEAR"]="CLEAR",["MOVE"]="MOVE",["ROTATE"]="ROTATE",["Status: Idle"]="Status: Idle",["Move Snap"]="Move Snap",["Angle Snap (deg)"]="Angle Snap (deg)",["SETTINGS"]="SETTINGS",["FILE MANAGER"]="FILE MANAGER",["SAVE MAP"]="SAVE MAP",["CANCEL"]="CANCEL",["FORMAT: NEW VERSION"]="FORMAT: NEW VERSION",["FORMAT: OLD VERSION"]="FORMAT: OLD VERSION",["ZONE EDITOR"]="ZONE EDITOR",["SPAWN ZONE"]="SPAWN ZONE",["TP ZONE TO ME"]="TP ZONE TO ME",["RESIZE BOX"]="RESIZE BOX",["SAVE AREA"]="SAVE AREA",["CLEAR BOX"]="CLEAR BOX",["INSTANT SAVE ALL"]="INSTANT SAVE ALL",["DUMP BLOCKS"]="DUMP BLOCKS (for devs)",["Disable invisible blocks"]="Disable invisible blocks",["Dont Build InvBlocks"]="Don't Build Invisible Blocks",["Save InvLights?"]="Save InvLights?",["Load InvLights?"]="Load InvLights?",["Auto-clear preview"]="Auto-clear preview",["Show warnings"]="Show warnings",["Preview transparency"]="Preview transparency",["Search timeout (s)"]="Search timeout (s)",["Build speed (s)"]="Build speed (s)",["Language"]="Language",["CLOSE"]="CLOSE",["Reset settings"]="Reset settings",["CREDITS AND LINKS"]="CREDITS AND LINKS",["ON"]="ON",["OFF"]="OFF",["hide"]="hide",["show"]="show",["Spawn zone first!"]="Spawn zone first!",["Resize Active"]="Resize Active",["Preview Loaded"]="Preview Loaded",["File not found"]="File not found",["Error: No preview active"]="Error: No preview active",["Error: Remotes not found"]="Error: Remotes not found",["No data to upload"]="No data to upload",["Upload Cancelled by user"]="Upload Cancelled by user",["Upload Finished"]="Upload Finished",["Saved: "]="Saved: ",["parts (size: "]="parts (size: ",["KB)"]="KB)",["Error saving file. Try again."]="Error saving file. Try again.",["Blocks: "]="Blocks: ",[" (fails: "]=" (fails: ",["Settings reset"]="Settings reset",["Skipped invisible blocks"]="Skipped invisible blocks",["Resize handles hidden"]="Resize handles hidden",["Resize handles shown"]="Resize handles shown",["Blocks in file:"]="Blocks in file:",["Instant Save Complete"]="Instant Save Complete",["Size: "]="Size: ",
         ["WelcomeTitle"]="Welcome to PBMMS",
         ["WelcomeText"]="PBMMS (Piggy Build Mode Maps Stealer) saves and rebuilds the regular Piggy Build Mode blocks.\n\nLinks, gates, triggers and audio blocks are saved and rebuilt too (with their connections).\n\nUse DUMP BLOCKS in the Zone Editor to export block info to PiggyMaps/blocks_dump.txt.",
         ["TranslateBtn"]="Translate",
@@ -22,7 +22,7 @@ local LANG = {
         ["Save Links?"]="Save Links?",["Load Links?"]="Load Links?",["Apply link config?"]="Apply link config?",["Include outside links?"]="Include outside links?",
     },
     Spanish = {
-        ["AUTOBUILD"]="AUTOCONSTRUIR",["SELECT MAP"]="SELECCIONAR MAPA",["PREVIEW LOCAL"]="VISTA PREVIA LOCAL",["UPLOAD SERVER"]="SUBIR AL SERVIDOR",["CLEAR"]="LIMPIAR",["MOVE"]="MOVER",["ROTATE"]="ROTAR",["Status: Idle"]="Estado: Inactivo",["Move Snap"]="Ajuste de movimiento",["Angle Snap (deg)"]="Ajuste de ángulo (grados)",["SETTINGS"]="AJUSTES",["FILE MANAGER"]="ADMINISTRADOR DE ARCHIVOS",["SAVE MAP"]="GUARDAR MAPA",["CANCEL"]="CANCELAR",["FORMAT: NEW VERSION"]="FORMATO: NUEVA VERSIÓN",["FORMAT: OLD VERSION"]="FORMATO: VIEJA VERSIÓN",["ZONE EDITOR"]="EDITOR DE ZONA",["SPAWN ZONE"]="ZONA DE APARICIÓN",["TP ZONE TO ME"]="TELEPORTAR ZONA A MÍ",["RESIZE BOX"]="REDIMENSIONAR CAJA",["SAVE AREA"]="GUARDAR ÁREA",["CLEAR BOX"]="LIMPIAR CAJA",["INSTANT SAVE ALL"]="GUARDADO INSTANTÁNEO",["DUMP BLOCKS"]="VOLCAR BLOQUES",["Disable invisible blocks"]="Desactivar bloques invisibles",["Dont Build InvBlocks"]="No construir bloques invisibles",["Save InvLights?"]="¿Guardar InvLights?",["Load InvLights?"]="¿Cargar InvLights?",["Auto-clear preview"]="Limpiar vista previa automáticamente",["Show warnings"]="Mostrar advertencias",["Preview transparency"]="Transparencia de vista previa",["Search timeout (s)"]="Tiempo de búsqueda (s)",["Build speed (s)"]="Velocidad de construcción (s)",["Language"]="Idioma",["CLOSE"]="CERRAR",["Reset settings"]="Restablecer ajustes",["CREDITS AND LINKS"]="CRÉDITOS Y ENLACES",["ON"]="ACTIVADO",["OFF"]="DESACTIVADO",["hide"]="ocultar",["show"]="mostrar",["Spawn zone first!"]="¡Primero crea la zona!",["Resize Active"]="Redimensionando",["Preview Loaded"]="Vista previa cargada",["File not found"]="Archivo no encontrado",["Error: No preview active"]="Error: No hay vista previa activa",["Error: Remotes not found"]="Error: No se encontraron los remotes",["No data to upload"]="No hay datos para subir",["Upload Cancelled by user"]="Subida cancelada por el usuario",["Upload Finished"]="Subida finalizada",["Saved: "]="Guardado: ",["parts (size: "]="partes (tamaño: ",["KB)"]="KB)",["Error saving file. Try again."]="Error al guardar. Intenta de nuevo.",["Blocks: "]="Bloques: ",[" (fails: "]=" (fallos: ",["Settings reset"]="Ajustes restablecidos",["Skipped invisible blocks"]="Bloques invisibles omitidos",["Resize handles hidden"]="Controles de redimensionamiento ocultos",["Resize handles shown"]="Controles de redimensionamiento mostrados",["Blocks in file:"]="Bloques en archivo:",["Instant Save Complete"]="Guardado instantáneo completo",["Size: "]="Tamaño: ",
+        ["AUTOBUILD"]="AUTOCONSTRUIR",["SELECT MAP"]="SELECCIONAR MAPA",["PREVIEW LOCAL"]="VISTA PREVIA LOCAL",["UPLOAD SERVER"]="SUBIR AL SERVIDOR",["CLEAR"]="LIMPIAR",["MOVE"]="MOVER",["ROTATE"]="ROTAR",["Status: Idle"]="Estado: Inactivo",["Move Snap"]="Ajuste de movimiento",["Angle Snap (deg)"]="Ajuste de ángulo (grados)",["SETTINGS"]="AJUSTES",["FILE MANAGER"]="ADMINISTRADOR DE ARCHIVOS",["SAVE MAP"]="GUARDAR MAPA",["CANCEL"]="CANCELAR",["FORMAT: NEW VERSION"]="FORMATO: NUEVA VERSIÓN",["FORMAT: OLD VERSION"]="FORMATO: VIEJA VERSIÓN",["ZONE EDITOR"]="EDITOR DE ZONA",["SPAWN ZONE"]="ZONA DE APARICIÓN",["TP ZONE TO ME"]="TELEPORTAR ZONA A MÍ",["RESIZE BOX"]="REDIMENSIONAR CAJA",["SAVE AREA"]="GUARDAR ÁREA",["CLEAR BOX"]="LIMPIAR CAJA",["INSTANT SAVE ALL"]="GUARDADO INSTANTÁNEO",["DUMP BLOCKS"]="VOLCAR BLOQUES (para devs)",["Disable invisible blocks"]="Desactivar bloques invisibles",["Dont Build InvBlocks"]="No construir bloques invisibles",["Save InvLights?"]="¿Guardar InvLights?",["Load InvLights?"]="¿Cargar InvLights?",["Auto-clear preview"]="Limpiar vista previa automáticamente",["Show warnings"]="Mostrar advertencias",["Preview transparency"]="Transparencia de vista previa",["Search timeout (s)"]="Tiempo de búsqueda (s)",["Build speed (s)"]="Velocidad de construcción (s)",["Language"]="Idioma",["CLOSE"]="CERRAR",["Reset settings"]="Restablecer ajustes",["CREDITS AND LINKS"]="CRÉDITOS Y ENLACES",["ON"]="ACTIVADO",["OFF"]="DESACTIVADO",["hide"]="ocultar",["show"]="mostrar",["Spawn zone first!"]="¡Primero crea la zona!",["Resize Active"]="Redimensionando",["Preview Loaded"]="Vista previa cargada",["File not found"]="Archivo no encontrado",["Error: No preview active"]="Error: No hay vista previa activa",["Error: Remotes not found"]="Error: No se encontraron los remotes",["No data to upload"]="No hay datos para subir",["Upload Cancelled by user"]="Subida cancelada por el usuario",["Upload Finished"]="Subida finalizada",["Saved: "]="Guardado: ",["parts (size: "]="partes (tamaño: ",["KB)"]="KB)",["Error saving file. Try again."]="Error al guardar. Intenta de nuevo.",["Blocks: "]="Bloques: ",[" (fails: "]=" (fallos: ",["Settings reset"]="Ajustes restablecidos",["Skipped invisible blocks"]="Bloques invisibles omitidos",["Resize handles hidden"]="Controles de redimensionamiento ocultos",["Resize handles shown"]="Controles de redimensionamiento mostrados",["Blocks in file:"]="Bloques en archivo:",["Instant Save Complete"]="Guardado instantáneo completo",["Size: "]="Tamaño: ",
         ["WelcomeTitle"]="Bienvenido a PBMMS",
         ["WelcomeText"]="PBMMS (Piggy Build Mode Maps Stealer) guarda y reconstruye los bloques normales de Piggy Build Mode.\n\nLos enlaces, compuertas, triggers y bloques de audio también se guardan y reconstruyen (con sus conexiones).\n\nUsa VOLCAR BLOQUES en el Editor de Zona para exportar la info de los bloques a PiggyMaps/blocks_dump.txt.",
         ["TranslateBtn"]="Traducir",
@@ -30,7 +30,7 @@ local LANG = {
         ["Save Links?"]="¿Guardar enlaces?",["Load Links?"]="¿Cargar enlaces?",["Apply link config?"]="¿Aplicar config. de enlaces?",["Include outside links?"]="¿Incluir enlaces externos?",
     },
     Portuguese = {
-        ["AUTOBUILD"]="AUTOCONSTRUIR",["SELECT MAP"]="SELECIONAR MAPA",["PREVIEW LOCAL"]="PRÉ-VISUALIZAÇÃO LOCAL",["UPLOAD SERVER"]="ENVIAR PARA SERVIDOR",["CLEAR"]="LIMPAR",["MOVE"]="MOVER",["ROTATE"]="GIRAR",["Status: Idle"]="Status: Inativo",["Move Snap"]="Ajuste de movimento",["Angle Snap (deg)"]="Ajuste de ângulo (graus)",["SETTINGS"]="CONFIGURAÇÕES",["FILE MANAGER"]="GERENCIADOR DE ARQUIVOS",["SAVE MAP"]="SALVAR MAPA",["CANCEL"]="CANCELAR",["FORMAT: NEW VERSION"]="FORMATO: NOVA VERSÃO",["FORMAT: OLD VERSION"]="FORMATO: VERSÃO ANTIGA",["ZONE EDITOR"]="EDITOR DE ZONA",["SPAWN ZONE"]="ZONA DE SPAWN",["TP ZONE TO ME"]="TELEPORTAR ZONA PARA MIM",["RESIZE BOX"]="REDIMENSIONAR CAIXA",["SAVE AREA"]="SALVAR ÁREA",["CLEAR BOX"]="LIMPAR CAIXA",["INSTANT SAVE ALL"]="SALVAR TUDO INSTANTÂNEO",["DUMP BLOCKS"]="DESPEJAR BLOCOS",["Disable invisible blocks"]="Desativar blocos invisíveis",["Dont Build InvBlocks"]="Não construir blocos invisíveis",["Save InvLights?"]="Salvar InvLights?",["Load InvLights?"]="Carregar InvLights?",["Auto-clear preview"]="Limpar pré-visualização automaticamente",["Show warnings"]="Mostrar avisos",["Preview transparency"]="Transparência da pré-visualização",["Search timeout (s)"]="Tempo de busca (s)",["Build speed (s)"]="Velocidade de construção (s)",["Language"]="Idioma",["CLOSE"]="FECHAR",["Reset settings"]="Restaurar configurações",["CREDITS AND LINKS"]="CRÉDITOS E LINKS",["ON"]="LIGADO",["OFF"]="DESLIGADO",["hide"]="ocultar",["show"]="mostrar",["Spawn zone first!"]="Crie a zona primeiro!",["Resize Active"]="Redimensionando",["Preview Loaded"]="Pré-visualização carregada",["File not found"]="Arquivo não encontrado",["Error: No preview active"]="Erro: Nenhuma pré-visualização ativa",["Error: Remotes not found"]="Erro: Remotes não encontrados",["No data to upload"]="Sem dados para enviar",["Upload Cancelled by user"]="Envio cancelado pelo usuário",["Upload Finished"]="Envio finalizado",["Saved: "]="Salvo: ",["parts (size: "]="partes (tamanho: ",["KB)"]="KB)",["Error saving file. Try again."]="Erro ao salvar. Tente novamente.",["Blocks: "]="Blocos: ",[" (fails: "]=" (falhas: ",["Settings reset"]="Configurações restauradas",["Skipped invisible blocks"]="Blocos invisíveis ignorados",["Resize handles hidden"]="Controles de redimensionamento ocultos",["Resize handles shown"]="Controles de redimensionamento mostrados",["Blocks in file:"]="Blocos no arquivo:",["Instant Save Complete"]="Salvamento instantâneo completo",["Size: "]="Tamanho: ",
+        ["AUTOBUILD"]="AUTOCONSTRUIR",["SELECT MAP"]="SELECIONAR MAPA",["PREVIEW LOCAL"]="PRÉ-VISUALIZAÇÃO LOCAL",["UPLOAD SERVER"]="ENVIAR PARA SERVIDOR",["CLEAR"]="LIMPAR",["MOVE"]="MOVER",["ROTATE"]="GIRAR",["Status: Idle"]="Status: Inativo",["Move Snap"]="Ajuste de movimento",["Angle Snap (deg)"]="Ajuste de ângulo (graus)",["SETTINGS"]="CONFIGURAÇÕES",["FILE MANAGER"]="GERENCIADOR DE ARQUIVOS",["SAVE MAP"]="SALVAR MAPA",["CANCEL"]="CANCELAR",["FORMAT: NEW VERSION"]="FORMATO: NOVA VERSÃO",["FORMAT: OLD VERSION"]="FORMATO: VERSÃO ANTIGA",["ZONE EDITOR"]="EDITOR DE ZONA",["SPAWN ZONE"]="ZONA DE SPAWN",["TP ZONE TO ME"]="TELEPORTAR ZONA PARA MIM",["RESIZE BOX"]="REDIMENSIONAR CAIXA",["SAVE AREA"]="SALVAR ÁREA",["CLEAR BOX"]="LIMPAR CAIXA",["INSTANT SAVE ALL"]="SALVAR TUDO INSTANTÂNEO",["DUMP BLOCKS"]="DESPEJAR BLOCOS (para devs)",["Disable invisible blocks"]="Desativar blocos invisíveis",["Dont Build InvBlocks"]="Não construir blocos invisíveis",["Save InvLights?"]="Salvar InvLights?",["Load InvLights?"]="Carregar InvLights?",["Auto-clear preview"]="Limpar pré-visualização automaticamente",["Show warnings"]="Mostrar avisos",["Preview transparency"]="Transparência da pré-visualização",["Search timeout (s)"]="Tempo de busca (s)",["Build speed (s)"]="Velocidade de construção (s)",["Language"]="Idioma",["CLOSE"]="FECHAR",["Reset settings"]="Restaurar configurações",["CREDITS AND LINKS"]="CRÉDITOS E LINKS",["ON"]="LIGADO",["OFF"]="DESLIGADO",["hide"]="ocultar",["show"]="mostrar",["Spawn zone first!"]="Crie a zona primeiro!",["Resize Active"]="Redimensionando",["Preview Loaded"]="Pré-visualização carregada",["File not found"]="Arquivo não encontrado",["Error: No preview active"]="Erro: Nenhuma pré-visualização ativa",["Error: Remotes not found"]="Erro: Remotes não encontrados",["No data to upload"]="Sem dados para enviar",["Upload Cancelled by user"]="Envio cancelado pelo usuário",["Upload Finished"]="Envio finalizado",["Saved: "]="Salvo: ",["parts (size: "]="partes (tamanho: ",["KB)"]="KB)",["Error saving file. Try again."]="Erro ao salvar. Tente novamente.",["Blocks: "]="Blocos: ",[" (fails: "]=" (falhas: ",["Settings reset"]="Configurações restauradas",["Skipped invisible blocks"]="Blocos invisíveis ignorados",["Resize handles hidden"]="Controles de redimensionamento ocultos",["Resize handles shown"]="Controles de redimensionamento mostrados",["Blocks in file:"]="Blocos no arquivo:",["Instant Save Complete"]="Salvamento instantâneo completo",["Size: "]="Tamanho: ",
         ["WelcomeTitle"]="Bem-vindo ao PBMMS",
         ["WelcomeText"]="PBMMS (Piggy Build Mode Maps Stealer) salva e reconstrói os blocos normais do Piggy Build Mode.\n\nLinks, portas, gatilhos e blocos de áudio também são salvos e reconstruídos (com suas conexões).\n\nUse DESPEJAR BLOCOS no Editor de Zona para exportar a info dos blocos para PiggyMaps/blocks_dump.txt.",
         ["TranslateBtn"]="Traduzir",
@@ -442,6 +442,8 @@ local function activateZoneScale()
 end
 
 local settings = {
+    fastUpload = true,
+    parallel = 8,
     disableInvisible = false, dontBuildInvBlocks = false, buildDelay = 0.05,
     autoClearPreview = false, showWarnings = true, searchTimeout = 20,
     previewTransparency = 0.5, saveInvLights = true, loadInvLights = true,
@@ -503,10 +505,12 @@ local function findTemplate(name)
     local found = nil
     -- 1) bloques de evento/tienda: ReplicatedStorage.SpecialBlocks.<Pack>.<Categoria>.<Nombre>.<Nombre>
     --    (es la plantilla que usa el juego al colocarlos; con la de Blocks el servidor no responde)
-    local sb = Services.RS:FindFirstChild("SpecialBlocks")
-    if sb then
-        for _, v in ipairs(sb:GetDescendants()) do
-            if v.Name == name and v:IsA("Model") and v.Parent and v.Parent.Name == name then found = v; break end
+    for _, rootName in ipairs({ "SpecialBlocks", "SecretBlocks" }) do
+        local sb = Services.RS:FindFirstChild(rootName)
+        if sb and not found then
+            for _, v in ipairs(sb:GetDescendants()) do
+                if v.Name == name and v:IsA("Model") and v.Parent and v.Parent.Name == name then found = v; break end
+            end
         end
     end
     -- 2) bloques normales: ReplicatedStorage.Blocks.<Categoria>.<Nombre>.<Nombre>
@@ -526,6 +530,17 @@ local function findTemplate(name)
             end
         end
         found = found or any
+    end
+    if not found then
+        -- ultimo recurso: cualquier otra carpeta de ReplicatedStorage (ej. bloques de desarrollador)
+        for _, top in ipairs(Services.RS:GetChildren()) do
+            if top ~= blocks and top.Name ~= "Functions" and (top:IsA("Folder") or top:IsA("Model")) then
+                for _, v in ipairs(top:GetDescendants()) do
+                    if v.Name == name and v:IsA("Model") and v.Parent and v.Parent.Name == name then found = v; break end
+                end
+                if found then break end
+            end
+        end
     end
     tplCache[name] = found or false
     return found
@@ -670,7 +685,7 @@ local function diffAgainst(inst, tc, tm, tinv)
 end
 
 local dumping = false
-local function dumpBlocks()
+local function dumpBlocks(onlySpecial)
     if dumping then showNotification("Dump already running", 2, Colors.Accent); return end
     local root = buildRoot()
     if not root then showNotification("No BuildModel found", 2, Colors.Accent); return end
@@ -687,6 +702,12 @@ local function dumpBlocks()
                 if c:IsA("Model") then
                     if isGate(c) then
                         ignored = ignored + 1
+                    elseif onlySpecial and (function()
+                            local t = findTemplate(c.Name)
+                            local b = Services.RS:FindFirstChild("Blocks")
+                            return t and b and t:IsDescendantOf(b)
+                        end)() then
+                        -- tipo normal (en Blocks): se omite en el dump de especiales
                     else
                         local g = groupsM[c.Name]
                         if not g then g = {}; groupsM[c.Name] = g; orderM[#orderM + 1] = c.Name end
@@ -706,6 +727,7 @@ local function dumpBlocks()
             L("Root: " .. root:GetFullName() .. " (" .. root.ClassName .. ")")
             L("Children: " .. total .. " | Model types: " .. #orderM .. " | non-Model types: " .. #orderO .. " | ignored link/audio models: " .. ignored)
 
+            if not onlySpecial then
             L("")
             L("##### TEMPLATE CATALOG: ReplicatedStorage.Blocks.<Category>.<Name>.<Name> #####")
             local blocks = Services.RS:FindFirstChild("Blocks")
@@ -726,19 +748,22 @@ local function dumpBlocks()
                 L("Blocks folder not found")
             end
 
+            end
             L("")
-            L("##### SPECIAL BLOCKS: ReplicatedStorage.SpecialBlocks.<Pack>.<Category>.<Name>.<Name> #####")
-            local sbf = Services.RS:FindFirstChild("SpecialBlocks")
-            if sbf then
-                for _, pack in ipairs(sbf:GetChildren()) do
-                    local names = {}
-                    for _, v in ipairs(pack:GetDescendants()) do
-                        if v:IsA("Model") and v.Parent and v.Parent.Name == v.Name then names[#names + 1] = v.Name end
+            L("##### SPECIAL / SECRET BLOCK PACKS: ReplicatedStorage.<SpecialBlocks|SecretBlocks>.<Pack>...<Name>.<Name> #####")
+            for _, rootName in ipairs({ "SpecialBlocks", "SecretBlocks" }) do
+                local sbf = Services.RS:FindFirstChild(rootName)
+                if sbf then
+                    for _, pack in ipairs(sbf:GetChildren()) do
+                        local names = {}
+                        for _, v in ipairs(pack:GetDescendants()) do
+                            if v:IsA("Model") and v.Parent and v.Parent.Name == v.Name then names[#names + 1] = v.Name end
+                        end
+                        L("[" .. rootName .. "." .. pack.Name .. "] " .. #names .. ": " .. table.concat(names, ", "))
                     end
-                    L("[" .. pack.Name .. "] " .. #names .. ": " .. table.concat(names, ", "))
+                else
+                    L(rootName .. " folder not found")
                 end
-            else
-                L("SpecialBlocks folder not found")
             end
 
             L("")
@@ -834,7 +859,7 @@ local function dumpBlocks()
                 local a = attrStr(sample)
                 L("MODEL" .. (a ~= "" and a or " attrs=(none)"))
                 L("TREE (rel = CFrame relative to model pivot):")
-                treeLines(sample, lines, 400)
+                treeLines(sample, lines, onlySpecial and 150 or 400)
                 L("CONFIGURATION:")
                 configLines(sample, lines)
                 if idx % 5 == 0 then task.wait() end
@@ -855,9 +880,9 @@ local function dumpBlocks()
             end
 
             local txt = table.concat(lines, "\n")
-            local okW, errW = pcall(function() writefile(folderPath .. "blocks_dump.txt", txt) end)
+            local okW, errW = pcall(function() writefile(folderPath .. (onlySpecial and "blocks_dump_special.txt" or "blocks_dump.txt"), txt) end)
             if okW then
-                resultMsg = "Dump: PiggyMaps/blocks_dump.txt (" .. #orderM .. " types, " .. string.format("%.1f", #txt / 1024) .. " KB)"
+                resultMsg = "Dump: PiggyMaps/" .. (onlySpecial and "blocks_dump_special.txt" or "blocks_dump.txt") .. " (" .. #orderM .. " types, " .. string.format("%.1f", #txt / 1024) .. " KB)"
             else
                 resultMsg = "Dump write error: " .. tostring(errW); resultColor = Colors.Accent
             end
@@ -953,7 +978,7 @@ end
 
 -- ================= FIN BLOQUES / DUMP =================
 
-local PanelSettings, SetContent = createPanel("SETTINGS", UDim2.fromOffset(300, 600), UDim2.new(0.5, -150, 0.5, -300))
+local PanelSettings, SetContent = createPanel("SETTINGS", UDim2.fromOffset(300, 672), UDim2.new(0.5, -150, 0.5, -336))
 PanelSettings.Parent = ScreenGui; PanelSettings.Visible = false
 local toggleButtons = {}
 
@@ -981,12 +1006,13 @@ local function createSlider(parent, y, key, labelKey, minVal, maxVal)
 end
 
 local yOff = 5
-for _, pair in ipairs({ {"disableInvisible","Disable invisible blocks"},{"dontBuildInvBlocks","Dont Build InvBlocks"},{"autoClearPreview","Auto-clear preview"},{"showWarnings","Show warnings"},{"saveInvLights","Save InvLights?"},{"loadInvLights","Load InvLights?"},{"saveLinks","Save Links?"},{"loadLinks","Load Links?"},{"applyLinkCfg","Apply link config?"},{"includeConnectedLinks","Include outside links?"},{"verifyLinks","Verify links (slower)"},{"realLinkPreview","Realistic link preview"} }) do
+for _, pair in ipairs({ {"fastUpload","Fast upload (parallel)"},{"disableInvisible","Disable invisible blocks"},{"dontBuildInvBlocks","Dont Build InvBlocks"},{"autoClearPreview","Auto-clear preview"},{"showWarnings","Show warnings"},{"saveInvLights","Save InvLights?"},{"loadInvLights","Load InvLights?"},{"saveLinks","Save Links?"},{"loadLinks","Load Links?"},{"applyLinkCfg","Apply link config?"},{"includeConnectedLinks","Include outside links?"},{"verifyLinks","Verify links (slower)"},{"realLinkPreview","Realistic link preview"} }) do
     createToggle(SetContent, yOff, pair[1], pair[2]); yOff = yOff + 32
 end
 createSlider(SetContent, yOff, "previewTransparency", "Preview transparency", 0, 1); yOff = yOff + 32
 createSlider(SetContent, yOff, "searchTimeout", "Search timeout (s)", 5, 30); yOff = yOff + 32
 createSlider(SetContent, yOff, "buildDelay", "Build speed (s)", 0.02, 1); yOff = yOff + 32
+createSlider(SetContent, yOff, "parallel", "Parallel uploads (max)", 1, 32); yOff = yOff + 32
 
 local langLabel = Instance.new("TextLabel", SetContent); langLabel.Size = UDim2.new(0.4, 0, 0, 28); langLabel.Position = UDim2.fromOffset(0, yOff); langLabel.Text = translate("Language") .. ":"; langLabel:SetAttribute("TranslationKey", "Language"); langLabel.TextColor3 = Color3.new(1,1,1); langLabel.BackgroundTransparency = 1; langLabel.Font = Enum.Font.GothamBold; langLabel.TextSize = 12; langLabel.TextXAlignment = Enum.TextXAlignment.Left
 local langBtn = Instance.new("TextButton", SetContent); langBtn.Size = UDim2.new(0.3, 0, 0, 28); langBtn.Position = UDim2.new(0.7, 0, 0, yOff); langBtn.Text = currentLanguage; langBtn.BackgroundColor3 = Colors.Dark; langBtn.TextColor3 = Color3.new(1,1,1); langBtn.Font = Enum.Font.GothamBold; langBtn.TextSize = 11
@@ -1000,7 +1026,7 @@ yOff = yOff + 32
 local resetBtn = Instance.new("TextButton", SetContent); resetBtn.Size = UDim2.new(0.48, 0, 0, 32); resetBtn.Position = UDim2.new(0, 0, 0, yOff); resetBtn.Text = translate("Reset settings"); resetBtn:SetAttribute("TranslationKey", "Reset settings"); resetBtn.BackgroundColor3 = Color3.fromRGB(200, 150, 50); resetBtn.TextColor3 = Color3.new(1,1,1); resetBtn.Font = Enum.Font.GothamBold; resetBtn.TextSize = 12
 Instance.new("UICorner", resetBtn).CornerRadius = UDim.new(0, 6)
 resetBtn.MouseButton1Click:Connect(function()
-    settings.disableInvisible = false; settings.dontBuildInvBlocks = false; settings.autoClearPreview = false; settings.showWarnings = true; settings.searchTimeout = 20; settings.buildDelay = 0.05; settings.previewTransparency = 0.5; settings.saveInvLights = true; settings.loadInvLights = true; settings.saveLinks = true; settings.loadLinks = true; settings.applyLinkCfg = true; settings.verifyLinks = false; settings.realLinkPreview = true; settings.includeConnectedLinks = false
+    settings.disableInvisible = false; settings.dontBuildInvBlocks = false; settings.autoClearPreview = false; settings.showWarnings = true; settings.searchTimeout = 20; settings.buildDelay = 0.05; settings.previewTransparency = 0.5; settings.saveInvLights = true; settings.loadInvLights = true; settings.saveLinks = true; settings.loadLinks = true; settings.applyLinkCfg = true; settings.verifyLinks = false; settings.realLinkPreview = true; settings.includeConnectedLinks = false; settings.parallel = 8; settings.fastUpload = true
     for _, t in ipairs(toggleButtons) do t.btn.Text = settings[t.key] and translate("ON") or translate("OFF"); t.btn.BackgroundColor3 = settings[t.key] and Colors.Success or Colors.Accent end
     showNotification(translate("Settings reset"), 2, Colors.Success)
 end)
@@ -1047,7 +1073,7 @@ local SettingsBtn = Instance.new("TextButton", BuildContent); SettingsBtn.Size =
 Instance.new("UICorner", SettingsBtn).CornerRadius = UDim.new(0, 6)
 SettingsBtn.MouseButton1Click:Connect(function() PanelSettings.Visible = not PanelSettings.Visible end)
 
-local PanelZone, ZoneContent = createPanel("ZONE EDITOR", UDim2.fromOffset(220, 345), UDim2.new(0.5, 60, 0.5, -172))
+local PanelZone, ZoneContent = createPanel("ZONE EDITOR", UDim2.fromOffset(220, 380), UDim2.new(0.5, 60, 0.5, -290))
 PanelZone.Parent = ScreenGui
 
 local function zoneBtn(textKey, pos, color)
@@ -1062,7 +1088,7 @@ local ResizeZ = zoneBtn("RESIZE BOX", UDim2.fromOffset(0, 87), Color3.fromRGB(0,
 local SaveZ = zoneBtn("SAVE AREA", UDim2.fromOffset(0, 128), Color3.fromRGB(0, 230, 118))
 local ClearBoxBtn = zoneBtn("CLEAR BOX", UDim2.fromOffset(0, 169), Colors.Accent)
 local InstantSaveBtn = zoneBtn("INSTANT SAVE ALL", UDim2.fromOffset(0, 210), Color3.fromRGB(255, 165, 0))
-local DumpBlocksBtn = zoneBtn("DUMP BLOCKS (FOR DEVS)", UDim2.fromOffset(0, 251), Color3.fromRGB(120, 120, 140))
+local DumpBlocksBtn = zoneBtn("DUMP BLOCKS", UDim2.fromOffset(0, 251), Color3.fromRGB(120, 120, 140))
 DumpBlocksBtn.MouseButton1Click:Connect(dumpBlocks)
 
 ClearBoxBtn.MouseButton1Click:Connect(function() SelectionPart.Parent = nil; SelectionOutline.Adornee = nil; cleanupHandles(); Status.Text = translate("Status: Idle"); showNotification("Zone cleared", 1.5, Colors.Accent) end)
@@ -1556,7 +1582,9 @@ UploadBtn.MouseButton1Click:Connect(function()
             local wiredCount, wireBad, placedLinks = 0, 0, {}
             local skippedLocked = 0
             local missingTpl, permanent, reasons = {}, {}, {}
-            local lockedTypes, lockedCount, placedByType = {}, {}, {}
+            local lockedTypes, lockedCount, placedByType, forcingType = {}, {}, {}, {}
+            local inflight = 0
+            local fast = settings.fastUpload ~= false
             local baseDelay = math.max(settings.buildDelay or 0.05, 0.02)
             local delay = baseDelay
             local placeTimeout = 1.5
@@ -1629,30 +1657,47 @@ UploadBtn.MouseButton1Click:Connect(function()
             end
 
             -- PlaceBlock; reintenta solo si el remote da error (si respondio no se vuelve a colocar, para no duplicar)
-            local lastReason = "unknown"
+            local reasonOf = setmetatable({}, { __mode = "k" })
+            local function setReason(r) reasonOf[coroutine.running()] = r end
+            local function getReason() return reasonOf[coroutine.running()] or "unknown" end
             local function invokePlace(template, cf, bc, mat, match, fallback)
                 for attempt = 1, 2 do
-                    if uploadCancelFlag then lastReason = "cancelled"; return nil end
+                    if uploadCancelFlag then setReason("cancelled"); return nil end
                     local tCall = tick()
                     local okI, ret = pcall(function() return pb:InvokeServer(template, cf, bc, mat) end)
                     if okI then
                         if typeof(ret) == "Instance" and ret.Parent and ret ~= root and not claimed[ret] then claimed[ret] = true; return ret end
                         local inst = claim(match, placeTimeout, fallback)
-                        if not inst then lastReason = "PlaceBlock returned " .. tostring(ret) .. " (" .. typeof(ret) .. ") but no new block appeared in " .. placeTimeout .. "s" .. srvNote(tCall) end
+                        if not inst then setReason("PlaceBlock returned " .. tostring(ret) .. " (" .. typeof(ret) .. ") but no new block appeared in " .. placeTimeout .. "s" .. srvNote(tCall)) end
                         return inst
                     end
-                    lastReason = "PlaceBlock error: " .. tostring(ret) .. srvNote(tCall)
+                    setReason("PlaceBlock error: " .. tostring(ret) .. srvNote(tCall))
                     task.wait(0.3)
                 end
                 return nil
             end
 
+            local function runParallel(list, limit, fn)
+                local nextK, inflightN = 1, 0
+                while nextK <= #list or inflightN > 0 do
+                    if uploadCancelFlag then
+                        if inflightN == 0 then break end
+                    else
+                        while inflightN < limit and nextK <= #list do
+                            local item = list[nextK]; nextK = nextK + 1; inflightN = inflightN + 1
+                            task.spawn(function() pcall(fn, item); inflightN = inflightN - 1 end)
+                        end
+                    end
+                    task.wait(0.03)
+                end
+            end
+
             local high, spawnN, highNote = true, 0, nil
             local function processEntry(e, prev)
                 local tpl = findTemplate(e.name)
-                if not tpl then missingTpl[e.name] = true; lastReason = "no template: " .. tostring(e.name); return false, true end
+                if not tpl then missingTpl[e.name] = true; setReason("no template: " .. tostring(e.name)); return false, true end
                 local anchor = prev:FindFirstChild("PBMMS_Anchor")
-                if not anchor then lastReason = "preview anchor missing"; return false, true end
+                if not anchor then setReason("preview anchor missing"); return false, true end
                 local cf = anchor.CFrame
 
                 -- adoptar un bloque ya existente en la misma casilla (mismo nombre) en vez de duplicar
@@ -1675,13 +1720,21 @@ UploadBtn.MouseButton1Click:Connect(function()
                         local sp = scf.Position
                         return invokePlace(tpl, scf, bcol, matv, function(ch)
                             return ch.Name == e.name and (refCF(ch).Position - sp).Magnitude < 8
-                        end, function(ch) return ch.Name == e.name end)
+                        end, function(ch) return inflight <= 1 and ch.Name == e.name end)
                     end
+                    while forcingType[e.name] do task.wait(0.1) end
+                    if lockedTypes[e.name] then return false, true, true end
                     inst = tryPlace(spawnCF)
                     if not inst then
-                        if (placedByType[e.name] or 0) == 0 then
+                        if forcingType[e.name] then
+                            -- otro hilo ya esta forzando este tipo: esperar su resultado
+                            while forcingType[e.name] do task.wait(0.1) end
+                            if lockedTypes[e.name] then return false, true, true end
+                            return false
+                        elseif (placedByType[e.name] or 0) == 0 then
                             -- este tipo nunca se ha podido colocar: pausa e intento de forzarlo (otro sitio/altura)
-                            local firstReason = lastReason
+                            forcingType[e.name] = true
+                            local firstReason = getReason()
                             for force = 1, 3 do
                                 if uploadCancelFlag then break end
                                 Status.Text = "Forcing '" .. e.name .. "' (" .. force .. "/3)..."
@@ -1690,6 +1743,7 @@ UploadBtn.MouseButton1Click:Connect(function()
                                 inst = tryPlace(fcf)
                                 if inst then break end
                             end
+                            forcingType[e.name] = nil
                             if not inst then
                                 lockedTypes[e.name] = firstReason
                                 task.spawn(showNotification, "Not obtainable, skipped: " .. e.name, 3, Colors.Accent)
@@ -1711,7 +1765,8 @@ UploadBtn.MouseButton1Click:Connect(function()
                     local pv = refCF(inst)
                     return (pv.Position - cf.Position).Magnitude <= 0.2 and pv.LookVector:Dot(cf.LookVector) > 0.999 and pv.UpVector:Dot(cf.UpVector) > 0.999
                 end
-                if not atTarget() then
+                local function moveToTarget()
+                    if atTarget() then return end
                     for try = 1, 2 do
                         pcall(function() cm:InvokeServer(inst, cf) end)
                         local t0 = tick()
@@ -1727,8 +1782,13 @@ UploadBtn.MouseButton1Click:Connect(function()
                     end
                 end
 
+                -- si CommitResize cubre TODAS las partes (ej. Block), mueve y redimensiona en una sola llamada (menos viajes al servidor)
+                local hasParts = e.parts and #e.parts > 0
+                local combined = fast and hasParts and #e.parts >= #basePartList(tpl)
+                if not combined then moveToTarget() end
+
                 -- partes redimensionadas (por indice): CommitResize(modelo, {parte, CFrame, Tamano, parte, CFrame, Tamano, ...})
-                if e.parts and #e.parts > 0 then
+                if hasParts then
                     local function resolved()
                         local pl = basePartList(inst)
                         local ic, im = partIndex(inst)
@@ -1744,7 +1804,8 @@ UploadBtn.MouseButton1Click:Connect(function()
                         end
                         return true
                     end
-                    if not sizesOk() then
+                    local function resizeDone() return sizesOk() and (not combined or atTarget()) end
+                    if not resizeDone() then
                         local rs = resolved()
                         local args = {}
                         for k, p in ipairs(e.parts) do
@@ -1760,13 +1821,14 @@ UploadBtn.MouseButton1Click:Connect(function()
                             for try = 1, 2 do
                                 pcall(function() cr:InvokeServer(inst, args) end)
                                 local t0 = tick()
-                                while not sizesOk() and tick() - t0 < 0.7 do task.wait(0.03) end
-                                if sizesOk() then break end
-                                if try == 2 then sizeBad = sizeBad + 1 end
+                                while not resizeDone() and tick() - t0 < 0.7 do task.wait(0.03) end
+                                if resizeDone() then break end
+                                if try == 2 and not sizesOk() then sizeBad = sizeBad + 1 end
                             end
                         end
                     end
                 end
+                if combined then moveToTarget() end
                 if e.gid then placedLinks[e.gid] = inst end
 
                 if ubs and e.cfg and next(e.cfg) and (not e.gid or settings.applyLinkCfg) then
@@ -1775,16 +1837,22 @@ UploadBtn.MouseButton1Click:Connect(function()
                 return true
             end
 
+            local prevOf = {}
+            for _, ch in ipairs(model:GetChildren()) do
+                local n = tonumber(ch.Name)
+                if n then prevOf[n] = ch end
+            end
+
             -- un intento sobre el indice i; devuelve (colocado, omitido_por_no_obtenible)
             local function attempt(i)
-                local e, prev = norm[i], model:FindFirstChild(tostring(i))
-                if not e or not prev then return true end
+                local e, prev = norm[i], prevOf[i]
+                if not e or not prev or not prev.Parent then return true end
                 if lockedTypes[e.name] then
                     lockedCount[e.name] = (lockedCount[e.name] or 0) + 1
                     prev:Destroy(); reasons[i] = nil
                     return false, true
                 end
-                lastReason = "unknown"
+                setReason("unknown")
                 local okP, res, perm, locked = pcall(function() return processEntry(e, prev) end)
                 if not okP then reasons[i] = "script error: " .. tostring(res); warn("Block " .. i .. ": " .. tostring(res)); return false end
                 if res then
@@ -1797,7 +1865,7 @@ UploadBtn.MouseButton1Click:Connect(function()
                     prev:Destroy(); reasons[i] = nil
                     return false, true
                 end
-                reasons[i] = lastReason
+                reasons[i] = getReason()
                 if perm then permanent[i] = true end
                 return false
             end
@@ -1806,7 +1874,7 @@ UploadBtn.MouseButton1Click:Connect(function()
             local todo = {}
             for i = 1, total do
                 local e = norm[i]
-                local prev = model:FindFirstChild(tostring(i))
+                local prev = prevOf[i]
                 if e and prev then
                     if skipByCfg(e) then
                         skippedCount = skippedCount + 1; prev:Destroy()
@@ -1828,28 +1896,63 @@ UploadBtn.MouseButton1Click:Connect(function()
                 Status.Text = translate("Blocks: ") .. n .. "/" .. work .. translate(" (fails: ") .. failedCount .. ")"
             end
 
-            -- pasada 1 (rapida)
-            local failedList, consec, okStreak, aborted = {}, 0, 0, false
-            for n, i in ipairs(todo) do
-                if uploadCancelFlag then break end
-                local okA, skA = attempt(i)
-                if skA then
-                    skippedLocked = skippedLocked + 1
-                elseif okA then
-                    placedCount = placedCount + 1; consec = 0; okStreak = okStreak + 1
-                    if okStreak >= 8 then delay = math.max(baseDelay, delay * 0.7); okStreak = 0 end
+            -- pasada 1: varios bloques a la vez. El maximo es el ajuste "Parallel uploads"; arranca bajo y sube mientras no haya fallos,
+            -- y se reduce si el servidor empieza a rechazar (aborta solo si rechaza 12 seguidos con concurrencia minima)
+            local failedList, consec, aborted, okStreak = {}, 0, false, 0
+            local maxConc = fast and math.clamp(math.floor(settings.parallel or 8), 1, 32) or 1
+            local conc = math.min(4, maxConc)
+            local nextK, doneN = 1, 0
+            local winFail, winTotal = 0, 0
+            while nextK <= work or inflight > 0 do
+                if uploadCancelFlag or aborted then
+                    if inflight == 0 then break end
                 else
-                    failedList[#failedList + 1] = i; failedCount = failedCount + 1
-                    okStreak = 0
-                    if not permanent[i] then
-                        consec = consec + 1
-                        delay = math.min(math.max(delay * 2, 0.15), 0.6)
-                        if consec >= 12 then aborted = true; break end
+                    while inflight < conc and nextK <= work do
+                        local i = todo[nextK]; nextK = nextK + 1; inflight = inflight + 1
+                        task.spawn(function()
+                            local okR, a, b = pcall(attempt, i)
+                            doneN = doneN + 1
+                            local okA, skA = okR and a, okR and b
+                            if not okR then reasons[i] = "script error: " .. tostring(a) end
+                            winTotal = winTotal + 1
+                            if skA then
+                                skippedLocked = skippedLocked + 1
+                            elseif okA then
+                                placedCount = placedCount + 1; consec = 0
+                                if not fast then
+                                    okStreak = okStreak + 1
+                                    if okStreak >= 8 then delay = math.max(baseDelay, delay * 0.7); okStreak = 0 end
+                                end
+                            else
+                                failedList[#failedList + 1] = i; failedCount = failedCount + 1
+                                winFail = winFail + 1
+                                if not fast then
+                                    okStreak = 0
+                                    if not permanent[i] then delay = math.min(math.max(delay * 2, 0.15), 0.6) end
+                                end
+                                if not permanent[i] then
+                                    consec = consec + 1
+                                    if consec >= 6 and conc > 2 then
+                                        conc = math.max(2, math.floor(conc / 2)); consec = 0
+                                    elseif consec >= 12 then
+                                        aborted = true
+                                    end
+                                end
+                            end
+                            if fast and winTotal >= 40 then
+                                if winFail == 0 then conc = math.min(conc + 2, maxConc)
+                                elseif winFail * 10 > winTotal then conc = math.max(2, math.floor(conc / 2)) end
+                                winFail, winTotal = 0, 0
+                            end
+                            if not fast and delay > 0.001 and not skA then task.wait(delay) end
+                            inflight = inflight - 1
+                        end)
                     end
                 end
-                if n % UPDATE_INTERVAL == 0 or n == work then progress(n) end
-                if delay > 0.001 and not skA then task.wait(delay) end
+                progress(doneN)
+                task.wait(fast and 0.1 or 0.02)
             end
+            conc = math.max(conc, 1)
 
             -- pasada 2: reintentar fallidos con mas paciencia (no si el servidor estaba rechazando en bloque)
             if #failedList > 0 and not uploadCancelFlag and not aborted then
@@ -1865,36 +1968,41 @@ UploadBtn.MouseButton1Click:Connect(function()
                 end
             end
 
-            -- conectar links (una llamada por compuerta con su lista completa). Verificar con GetChildLinks es opcional (mas lento)
+            -- conectar links (una llamada por compuerta con su lista completa), en paralelo. Verificar con GetChildLinks es opcional (mas lento)
             if next(placedLinks) and not uploadCancelFlag then
                 if not ul then
                     warn("UpdateBlockLink remote not found: links not wired")
                 else
                     ProgressText.Text = "Linking..."
+                    local jobs = {}
                     for i = 1, total do
-                        if uploadCancelFlag then break end
                         local e = norm[i]
-                        if e and e.gid and e.gto and #e.gto > 0 and placedLinks[e.gid] then
-                            local list = {}
-                            for _, tid in ipairs(e.gto) do if placedLinks[tid] then list[#list + 1] = placedLinks[tid] end end
-                            if #list > 0 then
-                                local good = false
-                                for try = 1, 2 do
-                                    local okL = pcall(function() ul:InvokeServer(placedLinks[e.gid], list) end)
-                                    if okL and settings.verifyLinks and gcl then
-                                        local okV, res = pcall(function() return gcl:InvokeServer(placedLinks[e.gid]) end)
-                                        local cnt = 0
-                                        if okV and type(res) == "table" then for _ in pairs(res) do cnt = cnt + 1 end end
-                                        if cnt == #list then good = true; break end
-                                    elseif okL then
-                                        good = true; break
-                                    end
-                                    task.wait(0.2)
-                                end
-                                if good then wiredCount = wiredCount + #list else wireBad = wireBad + 1 end
-                            end
-                        end
+                        if e and e.gid and e.gto and #e.gto > 0 and placedLinks[e.gid] then jobs[#jobs + 1] = i end
                     end
+                    local wdone = 0
+                    runParallel(jobs, math.max(1, math.min(maxConc, 8)), function(i)
+                        local e = norm[i]
+                        local list = {}
+                        for _, tid in ipairs(e.gto) do if placedLinks[tid] then list[#list + 1] = placedLinks[tid] end end
+                        if #list > 0 then
+                            local good = false
+                            for try = 1, 2 do
+                                local okL = pcall(function() ul:InvokeServer(placedLinks[e.gid], list) end)
+                                if okL and settings.verifyLinks and gcl then
+                                    local okV, res = pcall(function() return gcl:InvokeServer(placedLinks[e.gid]) end)
+                                    local cnt = 0
+                                    if okV and type(res) == "table" then for _ in pairs(res) do cnt = cnt + 1 end end
+                                    if cnt == #list then good = true; break end
+                                elseif okL then
+                                    good = true; break
+                                end
+                                task.wait(0.2)
+                            end
+                            if good then wiredCount = wiredCount + #list else wireBad = wireBad + 1 end
+                        end
+                        wdone = wdone + 1
+                        if wdone % 20 == 0 then Status.Text = "Linking " .. wdone .. "/" .. #jobs end
+                    end)
                 end
             end
 
