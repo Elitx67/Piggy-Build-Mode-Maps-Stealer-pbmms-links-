@@ -14,32 +14,65 @@ if makefolder then pcall(function() makefolder("PiggyMaps") end) end
 
 local LANG = {
     English = {
-        ["AUTOBUILD"]="AUTOBUILD",["SELECT MAP"]="SELECT MAP",["PREVIEW LOCAL"]="PREVIEW LOCAL",["UPLOAD SERVER"]="UPLOAD SERVER",["CLEAR"]="CLEAR",["MOVE"]="MOVE",["ROTATE"]="ROTATE",["Status: Idle"]="Status: Idle",["Move Snap"]="Move Snap",["Angle Snap (deg)"]="Angle Snap (deg)",["SETTINGS"]="SETTINGS",["FILE MANAGER"]="FILE MANAGER",["SAVE MAP"]="SAVE MAP",["CANCEL"]="CANCEL",["FORMAT: NEW VERSION"]="FORMAT: NEW VERSION",["FORMAT: OLD VERSION"]="FORMAT: OLD VERSION",["ZONE EDITOR"]="ZONE EDITOR",["SPAWN ZONE"]="SPAWN ZONE",["TP ZONE TO ME"]="TP ZONE TO ME",["RESIZE BOX"]="RESIZE BOX",["SAVE AREA"]="SAVE AREA",["CLEAR BOX"]="CLEAR BOX",["INSTANT SAVE ALL"]="INSTANT SAVE ALL",["DUMP BLOCKS"]="DUMP BLOCKS (for devs)",["Disable invisible blocks"]="Disable invisible blocks",["Dont Build InvBlocks"]="Don't Build Invisible Blocks",["Save InvLights?"]="Save InvLights?",["Load InvLights?"]="Load InvLights?",["Auto-clear preview"]="Auto-clear preview",["Show warnings"]="Show warnings",["Preview transparency"]="Preview transparency",["Search timeout (s)"]="Search timeout (s)",["Build speed (s)"]="Build speed (s)",["Language"]="Language",["CLOSE"]="CLOSE",["Reset settings"]="Reset settings",["CREDITS AND LINKS"]="CREDITS AND LINKS",["ON"]="ON",["OFF"]="OFF",["hide"]="hide",["show"]="show",["Spawn zone first!"]="Spawn zone first!",["Resize Active"]="Resize Active",["Preview Loaded"]="Preview Loaded",["File not found"]="File not found",["Error: No preview active"]="Error: No preview active",["Error: Remotes not found"]="Error: Remotes not found",["No data to upload"]="No data to upload",["Upload Cancelled by user"]="Upload Cancelled by user",["Upload Finished"]="Upload Finished",["Saved: "]="Saved: ",["parts (size: "]="parts (size: ",["KB)"]="KB)",["Error saving file. Try again."]="Error saving file. Try again.",["Blocks: "]="Blocks: ",[" (fails: "]=" (fails: ",["Settings reset"]="Settings reset",["Skipped invisible blocks"]="Skipped invisible blocks",["Resize handles hidden"]="Resize handles hidden",["Resize handles shown"]="Resize handles shown",["Blocks in file:"]="Blocks in file:",["Instant Save Complete"]="Instant Save Complete",["Size: "]="Size: ",
+        ["AUTOBUILD"]="AUTOBUILD",["SELECT MAP"]="SELECT MAP",["PREVIEW LOCAL"]="PREVIEW LOCAL",["UPLOAD SERVER"]="UPLOAD SERVER",["CLEAR"]="CLEAR",["MOVE"]="MOVE",["ROTATE"]="ROTATE",["Status: Idle"]="Status: Idle",["Move Snap"]="Move Snap",["Angle Snap (deg)"]="Angle Snap (deg)",["SETTINGS"]="SETTINGS",["FILE MANAGER"]="FILE MANAGER",["SAVE MAP"]="SAVE MAP",["CANCEL"]="CANCEL",["ZONE EDITOR"]="ZONE EDITOR",["SPAWN ZONE"]="SPAWN ZONE",["TP ZONE TO ME"]="TP ZONE TO ME",["RESIZE BOX"]="RESIZE BOX",["SAVE AREA"]="SAVE AREA",["CLEAR BOX"]="CLEAR BOX",["INSTANT SAVE ALL"]="INSTANT SAVE ALL",["DUMP BLOCKS"]="DUMP BLOCKS (for devs)",["Disable invisible blocks"]="Disable invisible blocks",["Dont Build InvBlocks"]="Don't Build Invisible Blocks",["Save InvLights?"]="Save InvLights?",["Load InvLights?"]="Load InvLights?",["Auto-clear preview"]="Auto-clear preview",["Show warnings"]="Show warnings",["Preview transparency"]="Preview transparency",["Search timeout (s)"]="Search timeout (s)",["Build speed (s)"]="Build speed (s)",["Language"]="Language",["CLOSE"]="CLOSE",["Reset settings"]="Reset settings",["CREDITS AND LINKS"]="CREDITS AND LINKS",["ON"]="ON",["OFF"]="OFF",["hide"]="hide",["show"]="show",["Spawn zone first!"]="Spawn zone first!",["Resize Active"]="Resize Active",["Preview Loaded"]="Preview Loaded",["File not found"]="File not found",["Error: No preview active"]="Error: No preview active",["Error: Remotes not found"]="Error: Remotes not found",["No data to upload"]="No data to upload",["Upload Cancelled by user"]="Upload Cancelled by user",["Upload Finished"]="Upload Finished",["Saved: "]="Saved: ",["parts (size: "]="parts (size: ",["KB)"]="KB)",["Error saving file. Try again."]="Error saving file. Try again.",["Blocks: "]="Blocks: ",[" (fails: "]=" (fails: ",["Settings reset"]="Settings reset",["Skipped invisible blocks"]="Skipped invisible blocks",["Resize handles hidden"]="Resize handles hidden",["Resize handles shown"]="Resize handles shown",["Blocks in file:"]="Blocks in file:",["Instant Save Complete"]="Instant Save Complete",["Size: "]="Size: ",
         ["WelcomeTitle"]="Welcome to PBMMS",
         ["WelcomeText"]="PBMMS (Piggy Build Mode Maps Stealer) saves and rebuilds the regular Piggy Build Mode blocks.\n\nLinks, gates, triggers and audio blocks are saved and rebuilt too (with their connections).\n\nUse DUMP BLOCKS in the Zone Editor to export block info to PiggyMaps/blocks_dump.txt.",
         ["TranslateBtn"]="Translate",
-        ["AcceptBtn"]="Accept",
+        ["ImagesTutorialUnavailable"]="Tutorial for Images To Block is not aviable now :(",
+        ["AcceptBtn"]="Accept",["DOWNLOAD IMAGE"]="Download Image",["PREVIEW"]="Preview",["Reset image settings"]="Reset image settings",["Palette"]="Palette",["NOTIFICATION HISTORY"]="Notification History",
         ["Save Links?"]="Save Links?",["Load Links?"]="Load Links?",["Apply link config?"]="Apply link config?",["Include outside links?"]="Include outside links?",
     },
     Spanish = {
-        ["AUTOBUILD"]="AUTOCONSTRUIR",["SELECT MAP"]="SELECCIONAR MAPA",["PREVIEW LOCAL"]="VISTA PREVIA LOCAL",["UPLOAD SERVER"]="SUBIR AL SERVIDOR",["CLEAR"]="LIMPIAR",["MOVE"]="MOVER",["ROTATE"]="ROTAR",["Status: Idle"]="Estado: Inactivo",["Move Snap"]="Ajuste de movimiento",["Angle Snap (deg)"]="Ajuste de ángulo (grados)",["SETTINGS"]="AJUSTES",["FILE MANAGER"]="ADMINISTRADOR DE ARCHIVOS",["SAVE MAP"]="GUARDAR MAPA",["CANCEL"]="CANCELAR",["FORMAT: NEW VERSION"]="FORMATO: NUEVA VERSIÓN",["FORMAT: OLD VERSION"]="FORMATO: VIEJA VERSIÓN",["ZONE EDITOR"]="EDITOR DE ZONA",["SPAWN ZONE"]="ZONA DE APARICIÓN",["TP ZONE TO ME"]="TELEPORTAR ZONA A MÍ",["RESIZE BOX"]="REDIMENSIONAR CAJA",["SAVE AREA"]="GUARDAR ÁREA",["CLEAR BOX"]="LIMPIAR CAJA",["INSTANT SAVE ALL"]="GUARDADO INSTANTÁNEO",["DUMP BLOCKS"]="VOLCAR BLOQUES (para devs)",["Disable invisible blocks"]="Desactivar bloques invisibles",["Dont Build InvBlocks"]="No construir bloques invisibles",["Save InvLights?"]="¿Guardar InvLights?",["Load InvLights?"]="¿Cargar InvLights?",["Auto-clear preview"]="Limpiar vista previa automáticamente",["Show warnings"]="Mostrar advertencias",["Preview transparency"]="Transparencia de vista previa",["Search timeout (s)"]="Tiempo de búsqueda (s)",["Build speed (s)"]="Velocidad de construcción (s)",["Language"]="Idioma",["CLOSE"]="CERRAR",["Reset settings"]="Restablecer ajustes",["CREDITS AND LINKS"]="CRÉDITOS Y ENLACES",["ON"]="ACTIVADO",["OFF"]="DESACTIVADO",["hide"]="ocultar",["show"]="mostrar",["Spawn zone first!"]="¡Primero crea la zona!",["Resize Active"]="Redimensionando",["Preview Loaded"]="Vista previa cargada",["File not found"]="Archivo no encontrado",["Error: No preview active"]="Error: No hay vista previa activa",["Error: Remotes not found"]="Error: No se encontraron los remotes",["No data to upload"]="No hay datos para subir",["Upload Cancelled by user"]="Subida cancelada por el usuario",["Upload Finished"]="Subida finalizada",["Saved: "]="Guardado: ",["parts (size: "]="partes (tamaño: ",["KB)"]="KB)",["Error saving file. Try again."]="Error al guardar. Intenta de nuevo.",["Blocks: "]="Bloques: ",[" (fails: "]=" (fallos: ",["Settings reset"]="Ajustes restablecidos",["Skipped invisible blocks"]="Bloques invisibles omitidos",["Resize handles hidden"]="Controles de redimensionamiento ocultos",["Resize handles shown"]="Controles de redimensionamiento mostrados",["Blocks in file:"]="Bloques en archivo:",["Instant Save Complete"]="Guardado instantáneo completo",["Size: "]="Tamaño: ",
+        ["AUTOBUILD"]="AUTOCONSTRUIR",["SELECT MAP"]="SELECCIONAR MAPA",["PREVIEW LOCAL"]="VISTA PREVIA LOCAL",["UPLOAD SERVER"]="SUBIR AL SERVIDOR",["CLEAR"]="LIMPIAR",["MOVE"]="MOVER",["ROTATE"]="ROTAR",["Status: Idle"]="Estado: Inactivo",["Move Snap"]="Ajuste de movimiento",["Angle Snap (deg)"]="Ajuste de ángulo (grados)",["SETTINGS"]="AJUSTES",["FILE MANAGER"]="ADMINISTRADOR DE ARCHIVOS",["SAVE MAP"]="GUARDAR MAPA",["CANCEL"]="CANCELAR",["ZONE EDITOR"]="EDITOR DE ZONA",["SPAWN ZONE"]="ZONA DE APARICIÓN",["TP ZONE TO ME"]="TELEPORTAR ZONA A MÍ",["RESIZE BOX"]="REDIMENSIONAR CAJA",["SAVE AREA"]="GUARDAR ÁREA",["CLEAR BOX"]="LIMPIAR CAJA",["INSTANT SAVE ALL"]="GUARDADO INSTANTÁNEO",["DUMP BLOCKS"]="VOLCAR BLOQUES (para devs)",["Disable invisible blocks"]="Desactivar bloques invisibles",["Dont Build InvBlocks"]="No construir bloques invisibles",["Save InvLights?"]="¿Guardar InvLights?",["Load InvLights?"]="¿Cargar InvLights?",["Auto-clear preview"]="Limpiar vista previa automáticamente",["Show warnings"]="Mostrar advertencias",["Preview transparency"]="Transparencia de vista previa",["Search timeout (s)"]="Tiempo de búsqueda (s)",["Build speed (s)"]="Velocidad de construcción (s)",["Language"]="Idioma",["CLOSE"]="CERRAR",["Reset settings"]="Restablecer ajustes",["CREDITS AND LINKS"]="CRÉDITOS Y ENLACES",["ON"]="ACTIVADO",["OFF"]="DESACTIVADO",["hide"]="ocultar",["show"]="mostrar",["Spawn zone first!"]="¡Primero crea la zona!",["Resize Active"]="Redimensionando",["Preview Loaded"]="Vista previa cargada",["File not found"]="Archivo no encontrado",["Error: No preview active"]="Error: No hay vista previa activa",["Error: Remotes not found"]="Error: No se encontraron los remotes",["No data to upload"]="No hay datos para subir",["Upload Cancelled by user"]="Subida cancelada por el usuario",["Upload Finished"]="Subida finalizada",["Saved: "]="Guardado: ",["parts (size: "]="partes (tamaño: ",["KB)"]="KB)",["Error saving file. Try again."]="Error al guardar. Intenta de nuevo.",["Blocks: "]="Bloques: ",[" (fails: "]=" (fallos: ",["Settings reset"]="Ajustes restablecidos",["Skipped invisible blocks"]="Bloques invisibles omitidos",["Resize handles hidden"]="Controles de redimensionamiento ocultos",["Resize handles shown"]="Controles de redimensionamiento mostrados",["Blocks in file:"]="Bloques en archivo:",["Instant Save Complete"]="Guardado instantáneo completo",["Size: "]="Tamaño: ",
         ["WelcomeTitle"]="Bienvenido a PBMMS",
         ["WelcomeText"]="PBMMS (Piggy Build Mode Maps Stealer) guarda y reconstruye los bloques normales de Piggy Build Mode.\n\nLos enlaces, compuertas, triggers y bloques de audio también se guardan y reconstruyen (con sus conexiones).\n\nUsa VOLCAR BLOQUES en el Editor de Zona para exportar la info de los bloques a PiggyMaps/blocks_dump.txt.",
         ["TranslateBtn"]="Traducir",
+        ["ImagesTutorialUnavailable"]="El tutorial de Images To Block no está disponible ahora :(",
         ["AcceptBtn"]="Aceptar",
         ["Save Links?"]="¿Guardar enlaces?",["Load Links?"]="¿Cargar enlaces?",["Apply link config?"]="¿Aplicar config. de enlaces?",["Include outside links?"]="¿Incluir enlaces externos?",
     },
     Portuguese = {
-        ["AUTOBUILD"]="AUTOCONSTRUIR",["SELECT MAP"]="SELECIONAR MAPA",["PREVIEW LOCAL"]="PRÉ-VISUALIZAÇÃO LOCAL",["UPLOAD SERVER"]="ENVIAR PARA SERVIDOR",["CLEAR"]="LIMPAR",["MOVE"]="MOVER",["ROTATE"]="GIRAR",["Status: Idle"]="Status: Inativo",["Move Snap"]="Ajuste de movimento",["Angle Snap (deg)"]="Ajuste de ângulo (graus)",["SETTINGS"]="CONFIGURAÇÕES",["FILE MANAGER"]="GERENCIADOR DE ARQUIVOS",["SAVE MAP"]="SALVAR MAPA",["CANCEL"]="CANCELAR",["FORMAT: NEW VERSION"]="FORMATO: NOVA VERSÃO",["FORMAT: OLD VERSION"]="FORMATO: VERSÃO ANTIGA",["ZONE EDITOR"]="EDITOR DE ZONA",["SPAWN ZONE"]="ZONA DE SPAWN",["TP ZONE TO ME"]="TELEPORTAR ZONA PARA MIM",["RESIZE BOX"]="REDIMENSIONAR CAIXA",["SAVE AREA"]="SALVAR ÁREA",["CLEAR BOX"]="LIMPAR CAIXA",["INSTANT SAVE ALL"]="SALVAR TUDO INSTANTÂNEO",["DUMP BLOCKS"]="DESPEJAR BLOCOS (para devs)",["Disable invisible blocks"]="Desativar blocos invisíveis",["Dont Build InvBlocks"]="Não construir blocos invisíveis",["Save InvLights?"]="Salvar InvLights?",["Load InvLights?"]="Carregar InvLights?",["Auto-clear preview"]="Limpar pré-visualização automaticamente",["Show warnings"]="Mostrar avisos",["Preview transparency"]="Transparência da pré-visualização",["Search timeout (s)"]="Tempo de busca (s)",["Build speed (s)"]="Velocidade de construção (s)",["Language"]="Idioma",["CLOSE"]="FECHAR",["Reset settings"]="Restaurar configurações",["CREDITS AND LINKS"]="CRÉDITOS E LINKS",["ON"]="LIGADO",["OFF"]="DESLIGADO",["hide"]="ocultar",["show"]="mostrar",["Spawn zone first!"]="Crie a zona primeiro!",["Resize Active"]="Redimensionando",["Preview Loaded"]="Pré-visualização carregada",["File not found"]="Arquivo não encontrado",["Error: No preview active"]="Erro: Nenhuma pré-visualização ativa",["Error: Remotes not found"]="Erro: Remotes não encontrados",["No data to upload"]="Sem dados para enviar",["Upload Cancelled by user"]="Envio cancelado pelo usuário",["Upload Finished"]="Envio finalizado",["Saved: "]="Salvo: ",["parts (size: "]="partes (tamanho: ",["KB)"]="KB)",["Error saving file. Try again."]="Erro ao salvar. Tente novamente.",["Blocks: "]="Blocos: ",[" (fails: "]=" (falhas: ",["Settings reset"]="Configurações restauradas",["Skipped invisible blocks"]="Blocos invisíveis ignorados",["Resize handles hidden"]="Controles de redimensionamento ocultos",["Resize handles shown"]="Controles de redimensionamento mostrados",["Blocks in file:"]="Blocos no arquivo:",["Instant Save Complete"]="Salvamento instantâneo completo",["Size: "]="Tamanho: ",
+        ["AUTOBUILD"]="AUTOCONSTRUIR",["SELECT MAP"]="SELECIONAR MAPA",["PREVIEW LOCAL"]="PRÉ-VISUALIZAÇÃO LOCAL",["UPLOAD SERVER"]="ENVIAR PARA SERVIDOR",["CLEAR"]="LIMPAR",["MOVE"]="MOVER",["ROTATE"]="GIRAR",["Status: Idle"]="Status: Inativo",["Move Snap"]="Ajuste de movimento",["Angle Snap (deg)"]="Ajuste de ângulo (graus)",["SETTINGS"]="CONFIGURAÇÕES",["FILE MANAGER"]="GERENCIADOR DE ARQUIVOS",["SAVE MAP"]="SALVAR MAPA",["CANCEL"]="CANCELAR",["ZONE EDITOR"]="EDITOR DE ZONA",["SPAWN ZONE"]="ZONA DE SPAWN",["TP ZONE TO ME"]="TELEPORTAR ZONA PARA MIM",["RESIZE BOX"]="REDIMENSIONAR CAIXA",["SAVE AREA"]="SALVAR ÁREA",["CLEAR BOX"]="LIMPAR CAIXA",["INSTANT SAVE ALL"]="SALVAR TUDO INSTANTÂNEO",["DUMP BLOCKS"]="DESPEJAR BLOCOS (para devs)",["Disable invisible blocks"]="Desativar blocos invisíveis",["Dont Build InvBlocks"]="Não construir blocos invisíveis",["Save InvLights?"]="Salvar InvLights?",["Load InvLights?"]="Carregar InvLights?",["Auto-clear preview"]="Limpar pré-visualização automaticamente",["Show warnings"]="Mostrar avisos",["Preview transparency"]="Transparência da pré-visualização",["Search timeout (s)"]="Tempo de busca (s)",["Build speed (s)"]="Velocidade de construção (s)",["Language"]="Idioma",["CLOSE"]="FECHAR",["Reset settings"]="Restaurar configurações",["CREDITS AND LINKS"]="CRÉDITOS E LINKS",["ON"]="LIGADO",["OFF"]="DESLIGADO",["hide"]="ocultar",["show"]="mostrar",["Spawn zone first!"]="Crie a zona primeiro!",["Resize Active"]="Redimensionando",["Preview Loaded"]="Pré-visualização carregada",["File not found"]="Arquivo não encontrado",["Error: No preview active"]="Erro: Nenhuma pré-visualização ativa",["Error: Remotes not found"]="Erro: Remotes não encontrados",["No data to upload"]="Sem dados para enviar",["Upload Cancelled by user"]="Envio cancelado pelo usuário",["Upload Finished"]="Envio finalizado",["Saved: "]="Salvo: ",["parts (size: "]="partes (tamanho: ",["KB)"]="KB)",["Error saving file. Try again."]="Erro ao salvar. Tente novamente.",["Blocks: "]="Blocos: ",[" (fails: "]=" (falhas: ",["Settings reset"]="Configurações restauradas",["Skipped invisible blocks"]="Blocos invisíveis ignorados",["Resize handles hidden"]="Controles de redimensionamento ocultos",["Resize handles shown"]="Controles de redimensionamento mostrados",["Blocks in file:"]="Blocos no arquivo:",["Instant Save Complete"]="Salvamento instantâneo completo",["Size: "]="Tamanho: ",
         ["WelcomeTitle"]="Bem-vindo ao PBMMS",
         ["WelcomeText"]="PBMMS (Piggy Build Mode Maps Stealer) salva e reconstrói os blocos normais do Piggy Build Mode.\n\nLinks, portas, gatilhos e blocos de áudio também são salvos e reconstruídos (com suas conexões).\n\nUse DESPEJAR BLOCOS no Editor de Zona para exportar a info dos blocos para PiggyMaps/blocks_dump.txt.",
         ["TranslateBtn"]="Traduzir",
+        ["ImagesTutorialUnavailable"]="O tutorial de Images To Block não está disponível agora :(",
         ["AcceptBtn"]="Aceitar",
         ["Save Links?"]="Salvar links?",["Load Links?"]="Carregar links?",["Apply link config?"]="Aplicar config. de links?",["Include outside links?"]="Incluir links externos?",
     }
 }
 
+-- Traducciones extra (ajustes que no tenian traduccion + panel de imagen)
+do
+    local EXTRA = {
+        Spanish = {
+            ["Fast upload (parallel)"]="Subida rápida (paralela)",["Verify links (slower)"]="Verificar links (más lento)",["Realistic link preview"]="Vista real de links",["Parallel uploads (max)"]="Subidas paralelas (máx)",
+            ["IMAGE TO BLOCKS"]="IMAGEN A BLOQUES",["LOAD IMAGE"]="CARGAR IMAGEN",["UPDATE PREVIEW"]="ACTUALIZAR VISTA",["PREVIEW IN WORLD"]="VISTA EN EL MUNDO",["SAVE AS MAP"]="GUARDAR COMO MAPA",
+            ["Merge same colors"]="Unir mismos colores",["Grayscale"]="Escala de grises",["Flip horizontal"]="Voltear horizontal",["Flip vertical"]="Voltear vertical",["Place on floor"]="Colocar en el suelo",["Snap to 90 deg"]="Ajustar a 90°",["Auto EXIF rotate"]="Rotación EXIF auto",["Save local copy"]="Guardar copia local",
+            ["Width (blocks)"]="Ancho (bloques)",["Height (0=auto)"]="Alto (0=auto)",["Block size (studs)"]="Tamaño bloque (studs)",["Thickness (studs)"]="Grosor (studs)",["Max colors"]="Máx. colores",["Dithering"]="Difuminado",["Brightness"]="Brillo",["Contrast"]="Contraste",["Saturation"]="Saturación",["Alpha cutoff"]="Corte de alfa",["Remove background"]="Quitar fondo",["Max merge size"]="Tamaño máx. unión",
+            ["Material"]="Material",["Decoder"]="Decodificador",["Rotate (deg)"]="Rotar (grados)",["Block name"]="Nombre del bloque",["DOWNLOAD IMAGE"]="DESCARGAR IMAGEN",["PREVIEW"]="VISTA PREVIA",["Reset image settings"]="Restablecer ajustes de imagen",["Palette"]="Paleta",["NOTIFICATION HISTORY"]="Historial de notificaciones",
+        },
+        Portuguese = {
+            ["Fast upload (parallel)"]="Envio rápido (paralelo)",["Verify links (slower)"]="Verificar links (mais lento)",["Realistic link preview"]="Prévia real de links",["Parallel uploads (max)"]="Envios paralelos (máx)",
+            ["IMAGE TO BLOCKS"]="IMAGEM PARA BLOCOS",["LOAD IMAGE"]="CARREGAR IMAGEM",["UPDATE PREVIEW"]="ATUALIZAR PRÉVIA",["PREVIEW IN WORLD"]="PRÉVIA NO MUNDO",["SAVE AS MAP"]="SALVAR COMO MAPA",
+            ["Merge same colors"]="Unir mesmas cores",["Grayscale"]="Tons de cinza",["Flip horizontal"]="Inverter horizontal",["Flip vertical"]="Inverter vertical",["Place on floor"]="Colocar no chão",["Snap to 90 deg"]="Ajustar a 90°",["Auto EXIF rotate"]="Rotação EXIF auto",["Save local copy"]="Salvar cópia local",
+            ["Width (blocks)"]="Largura (blocos)",["Height (0=auto)"]="Altura (0=auto)",["Block size (studs)"]="Tamanho bloco (studs)",["Thickness (studs)"]="Espessura (studs)",["Max colors"]="Máx. cores",["Dithering"]="Dithering",["Brightness"]="Brilho",["Contrast"]="Contraste",["Saturation"]="Saturação",["Alpha cutoff"]="Corte alfa",["Remove background"]="Remover fundo",["Max merge size"]="Tamanho máx. união",
+            ["Material"]="Material",["Decoder"]="Decodificador",["Rotate (deg)"]="Girar (graus)",["Block name"]="Nome do bloco",["DOWNLOAD IMAGE"]="BAIXAR IMAGEM",["PREVIEW"]="PRÉVIA",["Reset image settings"]="Restaurar config. de imagem",["Palette"]="Paleta",["NOTIFICATION HISTORY"]="Histórico de notificações",
+        },
+    }
+    for lang, t in pairs(EXTRA) do
+        for k, v in pairs(t) do LANG[lang][k] = v end
+    end
+end
+
 local currentLanguage = "English"
+pcall(function()
+    if isfile and isfile(folderPath .. "lang.txt") then
+        local l = readfile(folderPath .. "lang.txt")
+        if LANG[l] then currentLanguage = l end
+    end
+end)
+local function saveLang() pcall(function() writefile(folderPath .. "lang.txt", currentLanguage) end) end
 local function translate(key) return LANG[currentLanguage][key] or key end
 
 -- ================= FIRST-TIME WELCOME PANEL =================
@@ -116,6 +149,7 @@ if not isfile(ackFile) then
     
     WAcceptBtn.MouseButton1Click:Connect(function()
         pcall(function() writefile(ackFile, "true") end)
+        saveLang()
         WelcomeGUI:Destroy()
     end)
 end
@@ -134,8 +168,13 @@ NotificationContainer.BackgroundTransparency = 1
 NotificationContainer.Parent = ScreenGui
 NotificationContainer.ZIndex = 999
 
+local notifHistory = {}
+local notifPanelRefresh = nil
 local function showNotification(text, duration, color)
     duration = duration or 3
+    table.insert(notifHistory, 1, { os.date("%H:%M:%S"), tostring(text) })
+    if #notifHistory > 60 then table.remove(notifHistory) end
+    if notifPanelRefresh then pcall(notifPanelRefresh) end
     local frame = Instance.new("Frame")
     frame.Size = UDim2.new(1, 0, 0, 40)
     frame.BackgroundColor3 = color or Color3.fromRGB(30,30,40)
@@ -349,9 +388,6 @@ local ExpScroll = Instance.new("ScrollingFrame", ExpContent); ExpScroll.Size = U
 Instance.new("UICorner", ExpScroll).CornerRadius = UDim.new(0, 6)
 Instance.new("UIListLayout", ExpScroll).Padding = UDim.new(0, 4)
 
-local ExpModeBtn = Instance.new("TextButton", ExpContent); ExpModeBtn.Size = UDim2.new(1, 0, 0, 35); ExpModeBtn.Position = UDim2.new(0, 0, 1, -85); ExpModeBtn.BackgroundColor3 = Color3.fromRGB(60, 60, 160); ExpModeBtn.TextColor3 = Color3.new(1,1,1); ExpModeBtn.Font = Enum.Font.GothamBold; ExpModeBtn.TextSize = 12; ExpModeBtn.ZIndex = 101
-Instance.new("UICorner", ExpModeBtn).CornerRadius = UDim.new(0, 6)
-ExpModeBtn:SetAttribute("TranslationKey", "FORMAT: NEW VERSION")
 
 local ExpConfirmBtn = Instance.new("TextButton", ExpContent); ExpConfirmBtn.Size = UDim2.new(0.48, 0, 0, 35); ExpConfirmBtn.Position = UDim2.new(0, 0, 1, -40); ExpConfirmBtn.BackgroundColor3 = Colors.Success; ExpConfirmBtn.TextColor3 = Color3.new(1,1,1); ExpConfirmBtn.Font = Enum.Font.GothamBold; ExpConfirmBtn.TextSize = 12; ExpConfirmBtn.ZIndex = 101
 Instance.new("UICorner", ExpConfirmBtn).CornerRadius = UDim.new(0, 6)
@@ -361,14 +397,9 @@ local ExpCancelBtn = Instance.new("TextButton", ExpContent); ExpCancelBtn.Size =
 Instance.new("UICorner", ExpCancelBtn).CornerRadius = UDim.new(0, 6)
 ExpCancelBtn:SetAttribute("TranslationKey", "CANCEL")
 
-local expCallback, currentFormat = nil, "NEW"
-ExpModeBtn.MouseButton1Click:Connect(function()
-    if currentFormat == "NEW" then currentFormat = "OLD"; ExpModeBtn.BackgroundColor3 = Color3.fromRGB(160, 100, 50); ExpModeBtn:SetAttribute("TranslationKey", "FORMAT: OLD VERSION")
-    else currentFormat = "NEW"; ExpModeBtn.BackgroundColor3 = Color3.fromRGB(60, 60, 160); ExpModeBtn:SetAttribute("TranslationKey", "FORMAT: NEW VERSION") end
-    ExpModeBtn.Text = translate(ExpModeBtn:GetAttribute("TranslationKey"))
-end)
+local expCallback = nil
 ExpCancelBtn.MouseButton1Click:Connect(function() PanelExplorer.Visible = false end)
-ExpConfirmBtn.MouseButton1Click:Connect(function() PanelExplorer.Visible = false; if expCallback then expCallback(ExpNameInput.Text, currentFormat) end end)
+ExpConfirmBtn.MouseButton1Click:Connect(function() PanelExplorer.Visible = false; if expCallback then expCallback(ExpNameInput.Text) end end)
 
 local function refreshFileList()
     for _, v in ipairs(ExpScroll:GetChildren()) do if v:IsA("TextButton") then v:Destroy() end end
@@ -395,12 +426,10 @@ end
 
 local function openFileManager(mode, defaultText, callback)
     PanelExplorer.Parent = ScreenGui
-    local isSaveMode = (mode == "SAVE")
-    ExpModeBtn.Visible = isSaveMode
-    if isSaveMode then ExpScroll.Size = UDim2.new(1, 0, 1, -145); ExpConfirmBtn:SetAttribute("TranslationKey", "SAVE MAP"); ExpModeBtn:SetAttribute("TranslationKey", currentFormat == "NEW" and "FORMAT: NEW VERSION" or "FORMAT: OLD VERSION")
-    else ExpScroll.Size = UDim2.new(1, 0, 1, -95); ExpConfirmBtn:SetAttribute("TranslationKey", "SELECT MAP") end
+    ExpScroll.Size = UDim2.new(1, 0, 1, -95)
+    ExpConfirmBtn:SetAttribute("TranslationKey", mode == "SAVE" and "SAVE MAP" or "SELECT MAP")
     ExpNameInput.Text = defaultText; expCallback = callback; refreshFileList(); PanelExplorer.Visible = true
-    ExpModeBtn.Text = translate(ExpModeBtn:GetAttribute("TranslationKey")); ExpConfirmBtn.Text = translate(ExpConfirmBtn:GetAttribute("TranslationKey"))
+    ExpConfirmBtn.Text = translate(ExpConfirmBtn:GetAttribute("TranslationKey"))
 end
 
 local currentPreviewModel = nil
@@ -448,8 +477,17 @@ local settings = {
     autoClearPreview = false, showWarnings = true, searchTimeout = 20,
     previewTransparency = 0.5, saveInvLights = true, loadInvLights = true,
     saveLinks = true, loadLinks = true, applyLinkCfg = true,
-    includeConnectedLinks = false, verifyLinks = false, realLinkPreview = true
+    includeConnectedLinks = false, verifyLinks = false, realLinkPreview = true,
+    -- IMAGE TO BLOCKS
+    imgWidth = 64, imgHeight = 0, imgPixelSize = 1, imgDepth = 1,
+    imgMaxColors = 128, imgDither = 0, imgBrightness = 0, imgContrast = 1, imgSaturation = 1,
+    imgAlphaCut = 0.5, imgBgTol = 0, imgMaxSpan = 64,
+    imgMerge = true, imgGray = false, imgFlipH = false, imgFlipV = false,
+    imgFloor = false, imgSnapYaw = true, imgAutoExif = true, imgSaveCopy = true,
+    imgRot = 0, imgBlock = "Block", imgMaterial = "SmoothPlastic", imgDecoder = "Auto", imgPalette = "Full",
 }
+local DEFAULTS = {}
+for k, v in pairs(settings) do DEFAULTS[k] = v end
 
 -- ================= BLOQUES NORMALES (Links / Audio se ignoran por completo) =================
 local function buildRoot() return workspace:FindFirstChild("BuildModel") or workspace:FindFirstChild("LoadedMap") end
@@ -981,6 +1019,7 @@ end
 local PanelSettings, SetContent = createPanel("SETTINGS", UDim2.fromOffset(300, 672), UDim2.new(0.5, -150, 0.5, -336))
 PanelSettings.Parent = ScreenGui; PanelSettings.Visible = false
 local toggleButtons = {}
+local sliderSetters, sliderLabels, cycleRefreshers = {}, {}, {}
 
 local function createToggle(parent, y, key, labelKey)
     local lbl = Instance.new("TextLabel", parent); lbl.Size = UDim2.new(0.6, 0, 0, 28); lbl.Position = UDim2.fromOffset(0, y); lbl.Text = translate(labelKey); lbl:SetAttribute("TranslationKey", labelKey); lbl.TextColor3 = Color3.new(1,1,1); lbl.BackgroundTransparency = 1; lbl.Font = Enum.Font.GothamBold; lbl.TextSize = 12; lbl.TextXAlignment = Enum.TextXAlignment.Left
@@ -990,19 +1029,29 @@ local function createToggle(parent, y, key, labelKey)
     btn.MouseButton1Click:Connect(function() settings[key] = not settings[key]; btn.Text = settings[key] and translate("ON") or translate("OFF"); btn.BackgroundColor3 = settings[key] and Colors.Success or Colors.Accent end)
 end
 
-local function createSlider(parent, y, key, labelKey, minVal, maxVal)
-    local lbl = Instance.new("TextLabel", parent); lbl.Size = UDim2.new(0.5, 0, 0, 28); lbl.Position = UDim2.fromOffset(0, y); lbl.Text = translate(labelKey) .. ": " .. string.format("%.2f", settings[key]); lbl:SetAttribute("TranslationKey", labelKey); lbl.TextColor3 = Color3.new(1,1,1); lbl.BackgroundTransparency = 1; lbl.Font = Enum.Font.GothamBold; lbl.TextSize = 12; lbl.TextXAlignment = Enum.TextXAlignment.Left
+-- decimals: cantidad de decimales mostrados (0 = enteros). Cada slider registra su setter para que "Reset settings" lo actualice.
+local function createSlider(parent, y, key, labelKey, minVal, maxVal, decimals)
+    decimals = decimals or 2
+    local fmt = "%." .. decimals .. "f"
+    local function fmtv(v) return string.format(fmt, v) end
+    local lbl = Instance.new("TextLabel", parent); lbl.Size = UDim2.new(0.5, 0, 0, 28); lbl.Position = UDim2.fromOffset(0, y); lbl.Text = translate(labelKey) .. ": " .. fmtv(settings[key]); lbl.TextColor3 = Color3.new(1,1,1); lbl.BackgroundTransparency = 1; lbl.Font = Enum.Font.GothamBold; lbl.TextSize = 12; lbl.TextXAlignment = Enum.TextXAlignment.Left; lbl.TextTruncate = Enum.TextTruncate.AtEnd
+    sliderLabels[#sliderLabels + 1] = { lbl = lbl, labelKey = labelKey, key = key, fmt = fmt }
     local track = Instance.new("Frame", parent); track.Size = UDim2.new(0.3, 0, 0, 18); track.Position = UDim2.new(0.55, 0, 0, y + 5); track.BackgroundColor3 = Colors.Dark; Instance.new("UICorner", track).CornerRadius = UDim.new(0, 5)
     local fill = Instance.new("Frame", track); fill.BackgroundColor3 = Colors.Primary; fill.Size = UDim2.new(math.clamp((settings[key] - minVal) / (maxVal - minVal), 0, 1), 0, 1, 0); Instance.new("UICorner", fill).CornerRadius = UDim.new(0, 5)
-    local box = Instance.new("TextBox", parent); box.Size = UDim2.new(0.15, 0, 0, 28); box.Position = UDim2.new(0.85, 0, 0, y); box.Text = string.format("%.2f", settings[key]); box.BackgroundColor3 = Colors.Dark; box.TextColor3 = Color3.new(1,1,1); box.Font = Enum.Font.Gotham; box.TextSize = 11; Instance.new("UICorner", box).CornerRadius = UDim.new(0, 6)
+    local box = Instance.new("TextBox", parent); box.Size = UDim2.new(0.15, 0, 0, 28); box.Position = UDim2.new(0.85, 0, 0, y); box.Text = fmtv(settings[key]); box.BackgroundColor3 = Colors.Dark; box.TextColor3 = Color3.new(1,1,1); box.Font = Enum.Font.Gotham; box.TextSize = 11; Instance.new("UICorner", box).CornerRadius = UDim.new(0, 6)
     local drag = false
     local function setVal(v)
-        v = math.clamp(v, minVal, maxVal); settings[key] = v; fill.Size = UDim2.new((v - minVal) / (maxVal - minVal), 0, 1, 0); box.Text = string.format("%.2f", v); lbl.Text = translate(labelKey) .. ": " .. string.format("%.2f", v)
+        v = math.clamp(v, minVal, maxVal)
+        if decimals == 0 then v = math.floor(v + 0.5) end
+        settings[key] = v; fill.Size = UDim2.new((v - minVal) / (maxVal - minVal), 0, 1, 0); box.Text = fmtv(v); lbl.Text = translate(labelKey) .. ": " .. fmtv(v)
     end
-    track.InputBegan:Connect(function(i) if i.UserInputType == Enum.UserInputType.MouseButton1 then drag = true; local r = math.clamp((i.Position.X - track.AbsolutePosition.X) / track.AbsoluteSize.X, 0, 1); setVal(minVal + r * (maxVal - minVal)) end end)
-    track.InputEnded:Connect(function(i) if i.UserInputType == Enum.UserInputType.MouseButton1 then drag = false end end)
-    Services.UserInput.InputChanged:Connect(function(i) if drag and i.UserInputType == Enum.UserInputType.MouseMovement then local r = math.clamp((i.Position.X - track.AbsolutePosition.X) / track.AbsoluteSize.X, 0, 1); setVal(minVal + r * (maxVal - minVal)) end end)
-    box.FocusLost:Connect(function() local n = tonumber(box.Text); if n then setVal(n) else box.Text = string.format("%.2f", settings[key]) end end)
+    sliderSetters[key] = setVal
+    local function isPress(i) return i.UserInputType == Enum.UserInputType.MouseButton1 or i.UserInputType == Enum.UserInputType.Touch end
+    local function isMove(i) return i.UserInputType == Enum.UserInputType.MouseMovement or i.UserInputType == Enum.UserInputType.Touch end
+    track.InputBegan:Connect(function(i) if isPress(i) then drag = true; local r = math.clamp((i.Position.X - track.AbsolutePosition.X) / track.AbsoluteSize.X, 0, 1); setVal(minVal + r * (maxVal - minVal)) end end)
+    track.InputEnded:Connect(function(i) if isPress(i) then drag = false end end)
+    Services.UserInput.InputChanged:Connect(function(i) if drag and isMove(i) then local r = math.clamp((i.Position.X - track.AbsolutePosition.X) / track.AbsoluteSize.X, 0, 1); setVal(minVal + r * (maxVal - minVal)) end end)
+    box.FocusLost:Connect(function() local n = tonumber(box.Text); if n then setVal(n) else box.Text = fmtv(settings[key]) end end)
 end
 
 local yOff = 5
@@ -1012,22 +1061,24 @@ end
 createSlider(SetContent, yOff, "previewTransparency", "Preview transparency", 0, 1); yOff = yOff + 32
 createSlider(SetContent, yOff, "searchTimeout", "Search timeout (s)", 5, 30); yOff = yOff + 32
 createSlider(SetContent, yOff, "buildDelay", "Build speed (s)", 0.02, 1); yOff = yOff + 32
-createSlider(SetContent, yOff, "parallel", "Parallel uploads (max)", 1, 32); yOff = yOff + 32
+createSlider(SetContent, yOff, "parallel", "Parallel uploads (max)", 1, 32, 0); yOff = yOff + 32
 
 local langLabel = Instance.new("TextLabel", SetContent); langLabel.Size = UDim2.new(0.4, 0, 0, 28); langLabel.Position = UDim2.fromOffset(0, yOff); langLabel.Text = translate("Language") .. ":"; langLabel:SetAttribute("TranslationKey", "Language"); langLabel.TextColor3 = Color3.new(1,1,1); langLabel.BackgroundTransparency = 1; langLabel.Font = Enum.Font.GothamBold; langLabel.TextSize = 12; langLabel.TextXAlignment = Enum.TextXAlignment.Left
 local langBtn = Instance.new("TextButton", SetContent); langBtn.Size = UDim2.new(0.3, 0, 0, 28); langBtn.Position = UDim2.new(0.7, 0, 0, yOff); langBtn.Text = currentLanguage; langBtn.BackgroundColor3 = Colors.Dark; langBtn.TextColor3 = Color3.new(1,1,1); langBtn.Font = Enum.Font.GothamBold; langBtn.TextSize = 11
 Instance.new("UICorner", langBtn).CornerRadius = UDim.new(0, 6)
 local langOrder = {"English","Spanish","Portuguese"}
 langBtn.MouseButton1Click:Connect(function()
-    local idx = table.find(langOrder, currentLanguage); idx = idx and (idx % #langOrder) + 1 or 1; currentLanguage = langOrder[idx]; langBtn.Text = currentLanguage; updateUITexts()
+    local idx = table.find(langOrder, currentLanguage); idx = idx and (idx % #langOrder) + 1 or 1; currentLanguage = langOrder[idx]; langBtn.Text = currentLanguage; updateUITexts(); saveLang()
 end)
 yOff = yOff + 32
 
 local resetBtn = Instance.new("TextButton", SetContent); resetBtn.Size = UDim2.new(0.48, 0, 0, 32); resetBtn.Position = UDim2.new(0, 0, 0, yOff); resetBtn.Text = translate("Reset settings"); resetBtn:SetAttribute("TranslationKey", "Reset settings"); resetBtn.BackgroundColor3 = Color3.fromRGB(200, 150, 50); resetBtn.TextColor3 = Color3.new(1,1,1); resetBtn.Font = Enum.Font.GothamBold; resetBtn.TextSize = 12
 Instance.new("UICorner", resetBtn).CornerRadius = UDim.new(0, 6)
 resetBtn.MouseButton1Click:Connect(function()
-    settings.disableInvisible = false; settings.dontBuildInvBlocks = false; settings.autoClearPreview = false; settings.showWarnings = true; settings.searchTimeout = 20; settings.buildDelay = 0.05; settings.previewTransparency = 0.5; settings.saveInvLights = true; settings.loadInvLights = true; settings.saveLinks = true; settings.loadLinks = true; settings.applyLinkCfg = true; settings.verifyLinks = false; settings.realLinkPreview = true; settings.includeConnectedLinks = false; settings.parallel = 8; settings.fastUpload = true
+    for k, v in pairs(DEFAULTS) do settings[k] = v end
     for _, t in ipairs(toggleButtons) do t.btn.Text = settings[t.key] and translate("ON") or translate("OFF"); t.btn.BackgroundColor3 = settings[t.key] and Colors.Success or Colors.Accent end
+    for k, setter in pairs(sliderSetters) do setter(settings[k]) end
+    for _, f in ipairs(cycleRefreshers) do f() end
     showNotification(translate("Settings reset"), 2, Colors.Success)
 end)
 
@@ -1073,8 +1124,14 @@ local SettingsBtn = Instance.new("TextButton", BuildContent); SettingsBtn.Size =
 Instance.new("UICorner", SettingsBtn).CornerRadius = UDim.new(0, 6)
 SettingsBtn.MouseButton1Click:Connect(function() PanelSettings.Visible = not PanelSettings.Visible end)
 
+local ImageBtn = Instance.new("TextButton", BuildContent); ImageBtn.Size = UDim2.new(0.56, 0, 0, 28); ImageBtn.Position = UDim2.new(0.44, 0, 0, 317); ImageBtn.Text = translate("IMAGE TO BLOCKS"); ImageBtn:SetAttribute("TranslationKey", "IMAGE TO BLOCKS"); ImageBtn.BackgroundColor3 = Color3.fromRGB(190, 80, 160); ImageBtn.TextColor3 = Color3.new(1,1,1); ImageBtn.Font = Enum.Font.GothamBold; ImageBtn.TextSize = 11
+Instance.new("UICorner", ImageBtn).CornerRadius = UDim.new(0, 6)
+
 local PanelZone, ZoneContent = createPanel("ZONE EDITOR", UDim2.fromOffset(220, 380), UDim2.new(0.5, 60, 0.5, -290))
 PanelZone.Parent = ScreenGui
+
+local PanelImage, ImgContent = createPanel("IMAGE TO BLOCKS", UDim2.fromOffset(340, 560), UDim2.new(0.5, 40, 0.5, -280))
+PanelImage.Parent = ScreenGui; PanelImage.Visible = false
 
 local function zoneBtn(textKey, pos, color)
     local b = Instance.new("TextButton", ZoneContent); b.Size = UDim2.new(1, 0, 0, 36); b.Position = pos; b.Text = translate(textKey); b:SetAttribute("TranslationKey", textKey); b.BackgroundColor3 = color or Colors.Dark; b.TextColor3 = Color3.new(1,1,1); b.Font = Enum.Font.GothamBold; b.TextSize = 12
@@ -1143,7 +1200,7 @@ local function resizedParts(m, tpl, ref)
     return list
 end
 
-local function serializeModel(m, format)
+local function serializeModel(m)
     local tpl = findTemplate(m.Name)
     local ref = refCF(m)
     local bc, mat = m:GetAttribute("Color"), m:GetAttribute("Material")
@@ -1156,12 +1213,11 @@ local function serializeModel(m, format)
         p = { ref.X, ref.Y, ref.Z }, r = { math.deg(rx), math.deg(ry), math.deg(rz) }, s = { 4.5, 4.5, 4.5 }, c = { 0.8, 0.8, 0.8 }, m = matName }
     local plist = resizedParts(m, tpl, ref)
     if plist then e.mparts = plist; e.s = plist[1].s end
-    if format ~= "NEW" then e.n = m.Name; e.shape = "Block"; e.t = 0 end
     return e
 end
 
 -- Links: targets en cache (1 llamada remota por compuerta), grafo completo salientes + entrantes
-local function appendGates(data, format, inZone)
+local function appendGates(data, inZone)
     local root = buildRoot()
     if not root then return 0, 0 end
     local cache = {}
@@ -1211,7 +1267,7 @@ local function appendGates(data, format, inZone)
         for _, t in ipairs(targetsOf(g)) do
             if idOf[t] then to[#to + 1] = idOf[t]; edges = edges + 1 end
         end
-        local okS, e = pcall(serializeModel, g, format)
+        local okS, e = pcall(serializeModel, g)
         if okS then
             e.gid = i; e.gto = to
             data[#data + 1] = e
@@ -1255,14 +1311,14 @@ end
 
 local function mapRoot() return workspace:FindFirstChild("LoadedMap") or workspace:FindFirstChild("BuildModel") end
 
-local function collectModels(root, format, inZone)
+local function collectModels(root, inZone)
     Status.Text = "Saving blocks..."
     local data, seen = {}, 0
     for _, m in ipairs(root:GetChildren()) do
         if m:IsA("Model") and not isGate(m) then
             local okM, e = pcall(function()
                 if inZone and not inZone(refCF(m).Position) then return nil end
-                return serializeModel(m, format)
+                return serializeModel(m)
             end)
             if okM then
                 if e then data[#data + 1] = e end
@@ -1274,17 +1330,17 @@ local function collectModels(root, format, inZone)
         end
     end
     local gn, ge = 0, 0
-    if settings.saveLinks then gn, ge = appendGates(data, format, inZone) end
+    if settings.saveLinks then gn, ge = appendGates(data, inZone) end
     return data, gn, ge
 end
 
 SaveZ.MouseButton1Click:Connect(function()
     if not SelectionPart.Parent then Status.Text = translate("Spawn zone first!"); showNotification(translate("Spawn zone first!"), 2, Colors.Accent); return end
-    openFileManager("SAVE", "NewMap", guarded(function(saveName, format)
+    openFileManager("SAVE", "NewMap", guarded(function(saveName)
         local root = mapRoot()
         if not root then Status.Text = "No BuildModel/LoadedMap found"; return end
         local cf, sz = SelectionPart.CFrame, SelectionPart.Size
-        local data, gn, ge = collectModels(root, format, function(pos)
+        local data, gn, ge = collectModels(root, function(pos)
             local r = cf:PointToObjectSpace(pos)
             return math.abs(r.X) <= sz.X/2 and math.abs(r.Y) <= sz.Y/2 and math.abs(r.Z) <= sz.Z/2
         end)
@@ -1293,23 +1349,110 @@ SaveZ.MouseButton1Click:Connect(function()
 end)
 
 InstantSaveBtn.MouseButton1Click:Connect(function()
-    openFileManager("SAVE", "AllBlocks_Instant", guarded(function(saveName, format)
+    openFileManager("SAVE", "AllBlocks_Instant", guarded(function(saveName)
         local root = mapRoot()
         if not root then Status.Text = "No BuildModel/LoadedMap found"; return end
-        local data, gn, ge = collectModels(root, format, nil)
+        local data, gn, ge = collectModels(root, nil)
         saveFile(saveName, data, translate("Instant Save Complete") .. " (" .. saveName .. ") | links " .. gn .. ", wires " .. ge)
     end))
 end)
 
-local PanelCredits, CreditContent = createPanel("CREDITS AND LINKS", UDim2.fromOffset(250, 220), UDim2.new(0.5, 70, 0.5, 60))
+local PanelCredits, CreditContent = createPanel("CREDITS AND LINKS", UDim2.fromOffset(270, 250), UDim2.new(0.5, 70, 0.5, 60))
 PanelCredits.Parent = ScreenGui
-local function addCreditLabel(text, y, color)
-    local lbl = Instance.new("TextLabel", CreditContent)
-    lbl.Size = UDim2.new(1, 0, 0, 30); lbl.Position = UDim2.fromOffset(0, y); lbl.Text = text; lbl.TextColor3 = color or Color3.new(1,1,1); lbl.BackgroundTransparency = 1; lbl.Font = Enum.Font.Gotham; lbl.TextSize = 11; lbl.TextWrapped = true
+
+-- Clipboard compatibility: try common executor APIs safely, without assuming a specific executor.
+local function copyToClipboard(value)
+    if type(value) ~= "string" or value == "" then
+        return false, "Invalid clipboard text"
+    end
+
+    local attempts = {
+        function() if type(setclipboard) == "function" then return setclipboard(value) end return false end,
+        function() if type(toclipboard) == "function" then return toclipboard(value) end return false end,
+        function() if type(set_clipboard) == "function" then return set_clipboard(value) end return false end,
+        function() if type(clipboard) == "table" and type(clipboard.set) == "function" then return clipboard.set(value) end return false end,
+        function() if type(Clipboard) == "table" and type(Clipboard.set) == "function" then return Clipboard.set(value) end return false end,
+    }
+
+    for _, attempt in ipairs(attempts) do
+        local ok, result = pcall(attempt)
+        if ok and result ~= false then
+            return true
+        end
+    end
+    return false, "Clipboard API is not supported by this executor"
 end
-addCreditLabel("Discord: https://discord.gg/JFSj6zwTc", 0, Color3.fromRGB(0, 255, 150))
-addCreditLabel("Tutorial: https://youtu.be/yFnSC4etyFI", 35, Color3.fromRGB(255, 50, 50))
-addCreditLabel("Inspired by:\nModel manager by darki\nSteal maps from venoHub", 70, Color3.fromRGB(180,180,180))
+
+local function addCreditLink(label, url, y, color)
+    local btn = Instance.new("TextButton", CreditContent)
+    btn.Size = UDim2.new(1, -8, 0, 30)
+    btn.Position = UDim2.fromOffset(4, y)
+    btn.Text = label .. "  [COPY]"
+    btn.TextColor3 = color or Color3.new(1, 1, 1)
+    btn.BackgroundColor3 = Colors.Dark or Color3.fromRGB(35, 35, 48)
+    btn.BackgroundTransparency = 0.12
+    btn.BorderSizePixel = 0
+    btn.Font = Enum.Font.GothamBold
+    btn.TextSize = 11
+    btn.TextWrapped = true
+    btn.AutoButtonColor = true
+    Instance.new("UICorner", btn).CornerRadius = UDim.new(0, 6)
+
+    btn.MouseButton1Click:Connect(function()
+        local copied, reason = copyToClipboard(url)
+        if copied then
+            showNotification(label .. " copied to clipboard", 2, Colors.Success)
+        else
+            showNotification(reason or "Clipboard copy failed", 3, Colors.Accent)
+        end
+    end)
+    return btn
+end
+
+local ImagesTutorialNotice = Instance.new("TextLabel", CreditContent)
+ImagesTutorialNotice.Size = UDim2.new(1, -8, 0, 38)
+ImagesTutorialNotice.Position = UDim2.fromOffset(4, 0)
+ImagesTutorialNotice.BackgroundTransparency = 1
+ImagesTutorialNotice.Text = translate("ImagesTutorialUnavailable")
+ImagesTutorialNotice:SetAttribute("TranslationKey", "ImagesTutorialUnavailable")
+ImagesTutorialNotice.TextColor3 = Color3.fromRGB(255, 190, 90)
+ImagesTutorialNotice.Font = Enum.Font.Gotham
+ImagesTutorialNotice.TextSize = 10
+ImagesTutorialNotice.TextWrapped = true
+
+addCreditLink("Discord", "https://discord.gg/hx87AFXdGE", 42, Color3.fromRGB(0, 255, 150))
+addCreditLink("Tutorial", "https://youtu.be/5JcRQC7vnlY?si=ym5rIbkGMXuyykmb", 77, Color3.fromRGB(255, 90, 90))
+
+local InspiredLabel = Instance.new("TextLabel", CreditContent)
+InspiredLabel.Size = UDim2.new(1, -8, 0, 66)
+InspiredLabel.Position = UDim2.fromOffset(4, 112)
+InspiredLabel.Text = "Inspired by:\\nModel manager by darki\\nSteal maps from venoHub"
+InspiredLabel.TextColor3 = Color3.fromRGB(180, 180, 180)
+InspiredLabel.BackgroundTransparency = 1
+InspiredLabel.Font = Enum.Font.Gotham
+InspiredLabel.TextSize = 11
+InspiredLabel.TextWrapped = true
+
+local PanelNotif, NotifContent = createPanel("NOTIFICATION HISTORY", UDim2.fromOffset(300, 300), UDim2.new(0.5, -330, 0.5, 140))
+PanelNotif.Parent = ScreenGui; PanelNotif.Visible = false
+local NotifScroll = Instance.new("ScrollingFrame", NotifContent)
+NotifScroll.Size = UDim2.new(1, 0, 1, 0); NotifScroll.BackgroundColor3 = Colors.Dark; NotifScroll.BackgroundTransparency = 0.5
+NotifScroll.BorderSizePixel = 0; NotifScroll.ScrollBarThickness = 4; NotifScroll.CanvasSize = UDim2.new(0, 0, 0, 0)
+Instance.new("UICorner", NotifScroll).CornerRadius = UDim.new(0, 6)
+Instance.new("UIListLayout", NotifScroll).Padding = UDim.new(0, 3)
+notifPanelRefresh = function()
+    if not NotifScroll then return end
+    for _, c in ipairs(NotifScroll:GetChildren()) do if c:IsA("TextLabel") then c:Destroy() end end
+    for _, e in ipairs(notifHistory) do
+        local l = Instance.new("TextLabel", NotifScroll)
+        l.Size = UDim2.new(1, -8, 0, 22); l.BackgroundColor3 = Colors.Panel; l.BackgroundTransparency = 0.4
+        l.TextColor3 = Color3.new(1, 1, 1); l.Font = Enum.Font.Gotham; l.TextSize = 11
+        l.TextXAlignment = Enum.TextXAlignment.Left; l.TextTruncate = Enum.TextTruncate.AtEnd
+        l.Text = "  [" .. e[1] .. "]  " .. e[2]
+        Instance.new("UICorner", l).CornerRadius = UDim.new(0, 4)
+    end
+    NotifScroll.CanvasSize = UDim2.new(0, 0, 0, #notifHistory * 25)
+end
 
 local ToggleFrame = Instance.new("Frame"); ToggleFrame.Name = "ToggleFrame"; ToggleFrame.Size = UDim2.new(0, 60, 0, 60); ToggleFrame.Position = UDim2.new(0, 10, 0.5, -30); ToggleFrame.BackgroundColor3 = Colors.Panel; ToggleFrame.BackgroundTransparency = 0.2; ToggleFrame.Active = true; ToggleFrame.Draggable = true; ToggleFrame.ZIndex = 200; ToggleFrame.Parent = ScreenGui
 Instance.new("UICorner", ToggleFrame).CornerRadius = UDim.new(0, 12)
@@ -1317,7 +1460,7 @@ local ToggleBtn = Instance.new("TextButton", ToggleFrame); ToggleBtn.Size = UDim
 Instance.new("UICorner", ToggleBtn).CornerRadius = UDim.new(0, 12)
 
 local menusVisible = true
-local allMenus = {PanelBuild, PanelZone, PanelExplorer, PanelCredits, PanelSettings}
+local allMenus = {PanelBuild, PanelZone, PanelExplorer, PanelCredits, PanelSettings, PanelImage, PanelNotif}
 local visibilitySnapshot = {}
 local function toggleMenus()
     if menusVisible then
@@ -1328,9 +1471,20 @@ local function toggleMenus()
 end
 ToggleBtn.MouseButton1Click:Connect(toggleMenus)
 
+local LogBtn = Instance.new("TextButton", ScreenGui)
+LogBtn.Size = UDim2.new(0, 60, 0, 22); LogBtn.Position = UDim2.new(0, 10, 0.5, 32)
+LogBtn.BackgroundColor3 = Colors.Panel; LogBtn.BackgroundTransparency = 0.2
+LogBtn.Text = "LOG"; LogBtn.TextColor3 = Color3.new(1, 1, 1); LogBtn.Font = Enum.Font.GothamBold; LogBtn.TextSize = 12; LogBtn.ZIndex = 200
+Instance.new("UICorner", LogBtn).CornerRadius = UDim.new(0, 8)
+LogBtn.MouseButton1Click:Connect(function()
+    PanelNotif.Visible = not PanelNotif.Visible
+    if PanelNotif.Visible then notifPanelRefresh() end
+end)
+
 function updateUITexts()
     for _, obj in ipairs(ScreenGui:GetDescendants()) do if (obj:IsA("TextLabel") or obj:IsA("TextButton") or obj:IsA("TextBox")) and obj:GetAttribute("TranslationKey") then obj.Text = translate(obj:GetAttribute("TranslationKey")) end end
     for _, t in ipairs(toggleButtons) do t.btn.Text = settings[t.key] and translate("ON") or translate("OFF") end
+    for _, s in ipairs(sliderLabels) do s.lbl.Text = translate(s.labelKey) .. ": " .. string.format(s.fmt, settings[s.key]) end
     ToggleBtn.Text = translate(menusVisible and "hide" or "show")
 end
 updateUITexts()
@@ -1389,6 +1543,32 @@ end
 local function makePreview(e, i, off)
     local tpl = findTemplate(e.name)
     if not tpl then return nil end
+
+    -- Links / compuertas con "Realistic link preview" apagado: caja azul (sin el modelo real)
+    if (e.gid or gateLike(tpl, e.name)) and not settings.realLinkPreview then
+        local target = e.cf + off
+        local okB, bcf, bsize = pcall(function() return tpl:GetBoundingBox() end)
+        if not okB then bcf, bsize = tpl:GetPivot(), Vector3.new(4, 4, 4) end
+        bsize = Vector3.new(math.max(bsize.X, 1), math.max(bsize.Y, 1), math.max(bsize.Z, 1))
+        local bm = Instance.new("Model")
+        bm.Name = tostring(i)
+        local box = Instance.new("Part")
+        box.Name = "PBMMS_LinkBox"
+        box.Size = bsize
+        box.Color = Color3.fromRGB(40, 120, 255)
+        box.Material = Enum.Material.SmoothPlastic
+        box.Transparency = settings.previewTransparency
+        box.Anchored = true; box.CanCollide = false; box.CanQuery = false; box.CanTouch = false; box.CastShadow = false
+        box.CFrame = target * (refCF(tpl, e.name):Inverse() * bcf)
+        box.Parent = bm
+        local ba = Instance.new("Part")
+        ba.Name = "PBMMS_Anchor"; ba.Size = Vector3.new(0.2, 0.2, 0.2); ba.Transparency = 1
+        ba.Anchored = true; ba.CanCollide = false; ba.CanQuery = false; ba.CanTouch = false; ba.CastShadow = false
+        ba.CFrame = target
+        ba.Parent = bm
+        return bm
+    end
+
     local m = tpl:Clone()
     if not m then return nil end
     m.Name = tostring(i)
@@ -1433,34 +1613,28 @@ local function makePreview(e, i, off)
     return m
 end
 
-PreviewBtn.MouseButton1Click:Connect(function()
-    if uploading then showNotification("Upload in progress", 2, Colors.Accent); return end
-    local file = folderPath .. MapInputBtn.Text .. ".json"
-    if not isfile(file) then Status.Text = translate("File not found"); showNotification("File not found", 2, Colors.Accent); return end
-    local okD, rawData = pcall(function() return Services.Http:JSONDecode(readfile(file)) end)
-    if not okD or type(rawData) ~= "table" then showNotification("Invalid map file", 2, Colors.Accent); return end
+-- Crea el preview a partir de una lista de entradas (archivo o generador de imagenes).
+-- fixedOffset: si se da, se usa tal cual; si no, el primer bloque se coloca sobre el jugador.
+local function startPreview(blocksData, fixedOffset)
     local char = lp.Character
     local hrp = char and char:FindFirstChild("HumanoidRootPart")
-    if not hrp then return end
-    local blocksData = rawData.blocks or rawData
+    if not hrp then return false, "No character" end
 
-    local norm, firstCF, skippedLinks = {}, nil, 0
+    local norm, firstCF = {}, nil
     for i, d in ipairs(blocksData) do
-        local e, why = normalizeEntry(d)
+        local e = normalizeEntry(d)
         if e then
             norm[i] = e
             firstCF = firstCF or e.cf
-        elseif why == "link" then
-            skippedLinks = skippedLinks + 1
         end
     end
-    if not firstCF then showNotification("No blocks in file", 2, Colors.Accent); return end
+    if not firstCF then return false, "No blocks in file" end
 
     PreviewFolder:ClearAllChildren(); cleanupHandles()
     previewData = blocksData -- el upload usa EXACTAMENTE estos datos (indices = nombre de cada modelo del preview)
     previewNorm = norm
     currentPreviewModel = Instance.new("Model", PreviewFolder); currentPreviewModel.Name = "Preview_Group"
-    local lastOffset = hrp.Position - firstCF.Position
+    local lastOffset = fixedOffset or (hrp.Position - firstCF.Position)
     local bad, shown, missing = 0, 0, {}
     uploading = true -- bloquea Upload/Clear/Preview mientras se arma el preview
     for i = 1, #blocksData do
@@ -1480,7 +1654,17 @@ PreviewBtn.MouseButton1Click:Connect(function()
     uploading = false; updateBoundingPart(); Status.Text = translate("Preview Loaded")
     local mnames = {}
     for n in pairs(missing) do mnames[#mnames + 1] = n end
-    showNotification("Preview loaded: " .. shown .. " blocks" .. (bad > 0 and (" (bad: " .. bad .. ")") or "") .. (skippedLinks > 0 and (" (links ignored: " .. skippedLinks .. ")") or "") .. (#mnames > 0 and (" | no template: " .. table.concat(mnames, ",", 1, math.min(#mnames, 4))) or ""), 3, Colors.Success)
+    return true, "Preview loaded: " .. shown .. " blocks" .. (bad > 0 and (" (bad: " .. bad .. ")") or "") .. (#mnames > 0 and (" | no template: " .. table.concat(mnames, ",", 1, math.min(#mnames, 4))) or "")
+end
+
+PreviewBtn.MouseButton1Click:Connect(function()
+    if uploading then showNotification("Upload in progress", 2, Colors.Accent); return end
+    local file = folderPath .. MapInputBtn.Text .. ".json"
+    if not isfile(file) then Status.Text = translate("File not found"); showNotification("File not found", 2, Colors.Accent); return end
+    local okD, rawData = pcall(function() return Services.Http:JSONDecode(readfile(file)) end)
+    if not okD or type(rawData) ~= "table" then showNotification("Invalid map file", 2, Colors.Accent); return end
+    local ok, msg = startPreview(rawData.blocks or rawData)
+    showNotification(msg, ok and 3 or 2, ok and Colors.Success or Colors.Accent)
 end)
 
 MoveBtn.MouseButton1Click:Connect(function()
@@ -1512,6 +1696,1262 @@ RotateBtn.MouseButton1Click:Connect(function()
 end)
 
 ClearPrevBtn.MouseButton1Click:Connect(function() if uploading then showNotification("Upload in progress", 2, Colors.Accent); return end; PreviewFolder:ClearAllChildren(); currentPreviewModel = nil; previewData = nil; cleanupHandles(); Status.Text = translate("Status: Idle"); showNotification("Preview cleared", 1.5, Colors.Accent) end)
+
+-- ================= IMAGE TO BLOCKS (link / archivo -> bloques pintados) =================
+-- Flujo: LOAD IMAGE (descarga + decodifica) -> ajustes -> UPDATE PREVIEW -> PREVIEW IN WORLD -> UPLOAD SERVER
+-- Decodificadores: EditableImage (si el executor lo permite) y PNG/JPEG en Lua puro como respaldo.
+do
+local function __imgModule()
+    local floor, clamp, min, max, ceil = math.floor, math.clamp, math.min, math.max, math.ceil
+    local rb, wb = buffer.readu8, buffer.writeu8
+
+    local function fail(msg) error(msg, 0) end
+
+    local imgBusy, imgLastY = false, os.clock()
+    local function imgYield()
+        if uploadCancelFlag then error("Cancelled", 0) end
+        if os.clock() - imgLastY > 0.012 then task.wait(); imgLastY = os.clock() end
+    end
+    local function imgProgress(text, frac)
+        ProgressFrame.Visible = true
+        ProgressText.Text = text
+        Fill.Size = UDim2.new(clamp(frac or 0, 0, 1), 0, 0, 12)
+    end
+
+    local imgState = {}
+
+    -- ---------- descarga ----------
+    local HttpReq = (syn and syn.request) or (http and http.request) or http_request or request or (fluxus and fluxus.request)
+    local function download(url)
+        local err = "no HTTP function available in this executor"
+        if HttpReq then
+            local ok, res = pcall(HttpReq, { Url = url, Method = "GET", Headers = { ["User-Agent"] = "Mozilla/5.0", ["Accept"] = "image/*,*/*;q=0.8" } })
+            if ok and type(res) == "table" then
+                local code = res.StatusCode or res.Status
+                if res.Body and #res.Body > 0 and (code == 200 or code == nil) then return res.Body end
+                err = "HTTP " .. tostring(code) .. ((code == 403 or code == 404) and " (link expired? Discord links expire, copy a fresh one)" or "")
+            else
+                err = tostring(res)
+            end
+        end
+        local ok, body = pcall(function() return game:HttpGet(url, true) end)
+        if ok and type(body) == "string" and #body > 0 then return body end
+        return nil, err
+    end
+
+    local function sniff(b)
+        local b1, b2, b3, b4 = string.byte(b, 1, 4)
+        if b1 == 0x89 and b2 == 0x50 and b3 == 0x4E and b4 == 0x47 then return "png" end
+        if b1 == 0xFF and b2 == 0xD8 then return "jpg" end
+        if b:sub(1, 3) == "GIF" then return "gif" end
+        if b:sub(1, 4) == "RIFF" and b:sub(9, 12) == "WEBP" then return "webp" end
+        if b:sub(1, 2) == "BM" then return "bmp" end
+        return nil
+    end
+
+    -- ---------- orientacion (EXIF + rotacion manual) ----------
+    local function mapOrient(o, ox, oy, W, H)
+        if o == 1 then return ox, oy
+        elseif o == 2 then return W - 1 - ox, oy
+        elseif o == 3 then return W - 1 - ox, H - 1 - oy
+        elseif o == 4 then return ox, H - 1 - oy
+        elseif o == 5 then return oy, ox
+        elseif o == 6 then return oy, H - 1 - ox
+        elseif o == 7 then return W - 1 - oy, H - 1 - ox
+        else return W - 1 - oy, ox end
+    end
+    local function orientDims(o, W, H) if o >= 5 then return H, W end return W, H end
+    local ROT_CODE = { [0] = 1, [90] = 6, [180] = 3, [270] = 8 }
+
+    local function exifOrient(d, s, e)
+        local le = d:sub(s, s + 1) == "II"
+        local function r16(p) local a, b = d:byte(p, p + 1); if le then return b * 256 + a end return a * 256 + b end
+        local function r32(p)
+            local a, b, c, dd = d:byte(p, p + 3)
+            if le then return ((dd * 256 + c) * 256 + b) * 256 + a end
+            return ((a * 256 + b) * 256 + c) * 256 + dd
+        end
+        local ifd = s + r32(s + 4)
+        if ifd > e then return nil end
+        local n = r16(ifd)
+        for i = 0, n - 1 do
+            local p = ifd + 2 + i * 12
+            if r16(p) == 0x0112 then return r16(p + 8) end
+        end
+        return nil
+    end
+    local function readJpegOrientation(d)
+        local pos = 3
+        while pos + 3 < #d do
+            if d:byte(pos) ~= 0xFF then break end
+            local m = d:byte(pos + 1)
+            if m == 0xDA or m == 0xD9 then break end
+            local l = d:byte(pos + 2) * 256 + d:byte(pos + 3)
+            if m == 0xE1 and d:sub(pos + 4, pos + 9) == "Exif\0\0" then
+                local ok, o = pcall(exifOrient, d, pos + 10, pos + 1 + l)
+                if ok and o and o >= 1 and o <= 8 then return o end
+            end
+            pos = pos + 2 + l
+        end
+        return 1
+    end
+
+    -- ---------- INFLATE (zlib) ----------
+    local LBASE = {3,4,5,6,7,8,9,10,11,13,15,17,19,23,27,31,35,43,51,59,67,83,99,115,131,163,195,227,258}
+    local LEXT = {0,0,0,0,0,0,0,0,1,1,1,1,2,2,2,2,3,3,3,3,4,4,4,4,5,5,5,5,0}
+    local DBASE = {1,2,3,4,5,7,9,13,17,25,33,49,65,97,129,193,257,385,513,769,1025,1537,2049,3073,4097,6145,8193,12289,16385,24577}
+    local DEXT = {0,0,0,0,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,13,13}
+    local CLORDER = {16,17,18,0,8,7,9,6,10,5,11,4,12,3,13,2,14,1,15}
+    local FIXL, FIXD
+
+    local function huff(lengths, n)
+        local count = {}
+        for i = 0, 15 do count[i] = 0 end
+        for i = 1, n do count[lengths[i]] += 1 end
+        local offs = { [1] = 0 }
+        for l = 1, 14 do offs[l + 1] = offs[l] + count[l] end
+        local symbol = {}
+        for i = 1, n do
+            local l = lengths[i]
+            if l ~= 0 then symbol[offs[l]] = i - 1; offs[l] += 1 end
+        end
+        return { count = count, symbol = symbol }
+    end
+
+    local function inflate(data, startPos, out, outSize)
+        local byte = string.byte
+        local pos, bitbuf, bitcnt, outPos, sinceY = startPos, 0, 0, 0, 0
+        local function bits(need)
+            local val = bitbuf
+            while bitcnt < need do
+                val = bit32.bor(val, bit32.lshift(byte(data, pos) or 0, bitcnt))
+                pos += 1; bitcnt += 8
+            end
+            bitbuf = bit32.rshift(val, need)
+            bitcnt -= need
+            return bit32.band(val, bit32.lshift(1, need) - 1)
+        end
+        local function decode(h)
+            local code, first, index = 0, 0, 0
+            local count, symbol = h.count, h.symbol
+            for len = 1, 15 do
+                if bitcnt == 0 then bitbuf = byte(data, pos) or 0; pos += 1; bitcnt = 8 end
+                code += bit32.band(bitbuf, 1)
+                bitbuf = bit32.rshift(bitbuf, 1)
+                bitcnt -= 1
+                local c = count[len]
+                if code - c < first then return symbol[index + (code - first)] end
+                index += c; first += c; first *= 2; code *= 2
+            end
+            return nil
+        end
+        local last
+        repeat
+            last = bits(1)
+            local typ = bits(2)
+            if typ == 0 then
+                bitbuf, bitcnt = 0, 0
+                local len = byte(data, pos) + byte(data, pos + 1) * 256
+                pos += 4
+                for _ = 1, len do wb(out, outPos, byte(data, pos)); pos += 1; outPos += 1 end
+            elseif typ == 3 then
+                error("Bad PNG block", 0)
+            else
+                local lc, dc
+                if typ == 1 then
+                    if not FIXL then
+                        local l = {}
+                        for i = 1, 288 do l[i] = (i <= 144 and 8) or (i <= 256 and 9) or (i <= 280 and 7) or 8 end
+                        FIXL = huff(l, 288)
+                        local d = {}
+                        for i = 1, 30 do d[i] = 5 end
+                        FIXD = huff(d, 30)
+                    end
+                    lc, dc = FIXL, FIXD
+                else
+                    local nlen = bits(5) + 257
+                    local ndist = bits(5) + 1
+                    local ncode = bits(4) + 4
+                    local lens = {}
+                    for i = 1, 19 do lens[i] = 0 end
+                    for i = 1, ncode do lens[CLORDER[i] + 1] = bits(3) end
+                    local cl = huff(lens, 19)
+                    local all, idx = {}, 1
+                    while idx <= nlen + ndist do
+                        local sym = decode(cl)
+                        if not sym then error("Bad PNG data", 0) end
+                        if sym < 16 then
+                            all[idx] = sym; idx += 1
+                        else
+                            local prev, rep = 0, 0
+                            if sym == 16 then prev = all[idx - 1] or 0; rep = 3 + bits(2)
+                            elseif sym == 17 then rep = 3 + bits(3)
+                            else rep = 11 + bits(7) end
+                            for _ = 1, rep do all[idx] = prev; idx += 1 end
+                        end
+                    end
+                    local ll, dl = {}, {}
+                    for i = 1, nlen do ll[i] = all[i] end
+                    for i = 1, ndist do dl[i] = all[nlen + i] end
+                    lc, dc = huff(ll, nlen), huff(dl, ndist)
+                end
+                while true do
+                    local sym = decode(lc)
+                    if not sym then error("Bad PNG data", 0) end
+                    if sym < 256 then
+                        wb(out, outPos, sym); outPos += 1
+                    elseif sym == 256 then
+                        break
+                    else
+                        sym -= 257
+                        local len = LBASE[sym + 1] + bits(LEXT[sym + 1])
+                        local ds = decode(dc)
+                        if not ds then error("Bad PNG data", 0) end
+                        local dist = DBASE[ds + 1] + bits(DEXT[ds + 1])
+                        for _ = 1, len do wb(out, outPos, rb(out, outPos - dist)); outPos += 1 end
+                    end
+                    if outPos > outSize + 250 then error("PNG data overflow", 0) end
+                    sinceY += 1
+                    if sinceY > 20000 then sinceY = 0; imgYield() end
+                end
+            end
+        until last == 1
+    end
+
+    -- ---------- PNG ----------
+    local function be32(s, p)
+        local a, b, c, d = string.byte(s, p, p + 3)
+        return ((a * 256 + b) * 256 + c) * 256 + d
+    end
+
+    local function decodePNG(data)
+        local pos = 9
+        local w, h, depth, ctype, interlace
+        local idat, plte, trns = {}, nil, nil
+        while pos <= #data do
+            local len = be32(data, pos)
+            local typ = data:sub(pos + 4, pos + 7)
+            local body = data:sub(pos + 8, pos + 7 + len)
+            if typ == "IHDR" then
+                w = be32(body, 1); h = be32(body, 5); depth = body:byte(9); ctype = body:byte(10); interlace = body:byte(13)
+            elseif typ == "PLTE" then plte = body
+            elseif typ == "tRNS" then trns = body
+            elseif typ == "IDAT" then idat[#idat + 1] = body
+            elseif typ == "IEND" then break end
+            pos = pos + 12 + len
+        end
+        if not w then fail("Invalid PNG") end
+        if interlace == 1 then fail("Interlaced PNG not supported by Lua decoder") end
+        local spp = ({ [0] = 1, [2] = 3, [3] = 1, [4] = 2, [6] = 4 })[ctype]
+        if not spp then fail("Unsupported PNG color type") end
+        local bitsPP = spp * depth
+        local bytesPP = max(1, bitsPP // 8)
+        local rowBytes = ceil(w * bitsPP / 8)
+        local stride = rowBytes + 1
+        local rawSize = h * stride
+        local raw = buffer.create(rawSize + 300)
+        inflate(table.concat(idat), 3, raw, rawSize)
+
+        -- quitar filtros (en el mismo buffer)
+        for y = 0, h - 1 do
+            local rs = y * stride
+            local ft = rb(raw, rs)
+            local ps = rs - stride
+            if ft ~= 0 then
+                for i = 1, rowBytes do
+                    local o = rs + i
+                    local x = rb(raw, o)
+                    local a = i > bytesPP and rb(raw, o - bytesPP) or 0
+                    local b = y > 0 and rb(raw, ps + i) or 0
+                    if ft == 1 then x += a
+                    elseif ft == 2 then x += b
+                    elseif ft == 3 then x += (a + b) // 2
+                    elseif ft == 4 then
+                        local c = (y > 0 and i > bytesPP) and rb(raw, ps + i - bytesPP) or 0
+                        local p = a + b - c
+                        local pa, pb, pc = math.abs(p - a), math.abs(p - b), math.abs(p - c)
+                        if pa <= pb and pa <= pc then x += a elseif pb <= pc then x += b else x += c end
+                    end
+                    wb(raw, o, x % 256)
+                end
+            end
+            if y % 32 == 0 then imgYield() end
+        end
+
+        -- a RGBA
+        local out = buffer.create(w * h * 4)
+        local maxv = 2 ^ depth - 1
+        for y = 0, h - 1 do
+            local rs = y * stride + 1
+            for x = 0, w - 1 do
+                local r, g, b, a
+                if depth == 8 and ctype == 6 then
+                    local o = rs + x * 4
+                    r, g, b, a = rb(raw, o), rb(raw, o + 1), rb(raw, o + 2), rb(raw, o + 3)
+                elseif depth == 8 and ctype == 2 then
+                    local o = rs + x * 3
+                    r, g, b, a = rb(raw, o), rb(raw, o + 1), rb(raw, o + 2), 255
+                else
+                    local function S(k)
+                        local idx = x * spp + k
+                        if depth == 8 then return rb(raw, rs + idx)
+                        elseif depth == 16 then return rb(raw, rs + idx * 2)
+                        else
+                            local bit = idx * depth
+                            local byte = rb(raw, rs + bit // 8)
+                            return bit32.band(bit32.rshift(byte, 8 - depth - (bit % 8)), maxv)
+                        end
+                    end
+                    if ctype == 0 then
+                        local v = S(0); if depth < 8 then v = floor(v * 255 / maxv) end
+                        r, g, b, a = v, v, v, 255
+                    elseif ctype == 2 then
+                        r, g, b, a = S(0), S(1), S(2), 255
+                    elseif ctype == 3 then
+                        local idx = S(0)
+                        if plte then r, g, b = plte:byte(idx * 3 + 1), plte:byte(idx * 3 + 2), plte:byte(idx * 3 + 3) end
+                        r, g, b = r or 0, g or 0, b or 0
+                        a = (trns and trns:byte(idx + 1)) or 255
+                    elseif ctype == 4 then
+                        local v = S(0); r, g, b, a = v, v, v, S(1)
+                    else
+                        r, g, b, a = S(0), S(1), S(2), S(3)
+                    end
+                end
+                local o = (y * w + x) * 4
+                wb(out, o, r); wb(out, o + 1, g); wb(out, o + 2, b); wb(out, o + 3, a)
+            end
+            if y % 16 == 0 then imgYield() end
+        end
+        return { w = w, h = h, buf = out, orient = 1 }
+    end
+
+    -- ---------- JPEG baseline (en Lua puro) ----------
+    local ZZ = {0,1,8,16,9,2,3,10,17,24,32,25,18,11,4,5,12,19,26,33,40,48,41,34,27,20,13,6,7,14,21,28,35,42,49,56,57,50,43,36,29,22,15,23,30,37,44,51,58,59,52,45,38,31,39,46,53,60,61,54,47,55,62,63}
+    local IC = {}
+    for x = 0, 7 do
+        for u = 0, 7 do
+            IC[x * 8 + u + 1] = (u == 0 and 0.7071067811865476 or 1) * math.cos((2 * x + 1) * u * math.pi / 16) / 2
+        end
+    end
+    local idctTmp = table.create(64, 0)
+    local function idct8(blk, out)
+        for v = 0, 7 do
+            local o = v * 8
+            local f0, f1, f2, f3, f4, f5, f6, f7 = blk[o + 1], blk[o + 2], blk[o + 3], blk[o + 4], blk[o + 5], blk[o + 6], blk[o + 7], blk[o + 8]
+            for x = 0, 7 do
+                local c = x * 8
+                idctTmp[o + x + 1] = f0 * IC[c + 1] + f1 * IC[c + 2] + f2 * IC[c + 3] + f3 * IC[c + 4] + f4 * IC[c + 5] + f5 * IC[c + 6] + f6 * IC[c + 7] + f7 * IC[c + 8]
+            end
+        end
+        for x = 0, 7 do
+            local t0, t1, t2, t3, t4, t5, t6, t7 = idctTmp[x + 1], idctTmp[x + 9], idctTmp[x + 17], idctTmp[x + 25], idctTmp[x + 33], idctTmp[x + 41], idctTmp[x + 49], idctTmp[x + 57]
+            for y = 0, 7 do
+                local c = y * 8
+                out[y * 8 + x + 1] = t0 * IC[c + 1] + t1 * IC[c + 2] + t2 * IC[c + 3] + t3 * IC[c + 4] + t4 * IC[c + 5] + t5 * IC[c + 6] + t6 * IC[c + 7] + t7 * IC[c + 8]
+            end
+        end
+    end
+
+    local function decodeJPEG(data, fullRes, targetW)
+        local byte = string.byte
+        local len = #data
+        local orient = readJpegOrientation(data)
+        local pos = 3
+        local qt, hdc, hac = {}, {}, {}
+        local comps, width, height, restart = nil, 0, 0, 0
+        local bp, bitBuf, bitCnt = 1, 0, 0
+        local dcOnly = false
+        local Hmax, Vmax, mcusX, mcusY = 1, 1, 0, 0
+        local scans = 0
+        local function u16(p) return byte(data, p) * 256 + byte(data, p + 1) end
+
+        local function readBit()
+            if bitCnt == 0 then
+                local b = byte(data, bp) or 0
+                bp += 1
+                if b == 0xFF then
+                    local b2 = byte(data, bp) or 0
+                    if b2 == 0 then bp += 1 else bp -= 1; b = 0 end
+                end
+                bitBuf = b; bitCnt = 8
+            end
+            bitCnt -= 1
+            return bit32.band(bit32.rshift(bitBuf, bitCnt), 1)
+        end
+        local function receive(n)
+            local v = 0
+            for _ = 1, n do v = v * 2 + readBit() end
+            return v
+        end
+        local function extend(v, n)
+            if n == 0 then return 0 end
+            if v < 2 ^ (n - 1) then return v - 2 ^ n + 1 end
+            return v
+        end
+        local function decodeH(h)
+            local code, first, index = 0, 0, 0
+            local count, symbol = h.count, h.symbol
+            for l = 1, 16 do
+                code += readBit()
+                local c = count[l]
+                if code - c < first then return symbol[index + (code - first)] end
+                index += c; first += c; first *= 2; code *= 2
+            end
+            return 0
+        end
+
+        local blk, outb = table.create(64, 0), table.create(64, 0)
+        local function decodeBlock(c, hd, ha, bx, by)
+            for i = 1, 64 do blk[i] = 0 end
+            local t = decodeH(hd)
+            local diff = 0
+            if t and t > 0 then diff = extend(receive(t), t) end
+            c.pred += diff
+            local q = qt[c.tq]
+            if not q then fail("JPEG: missing quantization table") end
+            blk[1] = c.pred * q[1]
+            local k = 1
+            while k < 64 do
+                local rs = decodeH(ha)
+                if not rs then break end
+                local s = rs % 16
+                local r = rs // 16
+                if s == 0 then
+                    if r == 15 then k += 16 else break end
+                else
+                    k += r
+                    if k > 63 then break end
+                    blk[ZZ[k + 1] + 1] = extend(receive(s), s) * q[k + 1]
+                    k += 1
+                end
+            end
+            if dcOnly then
+                local v = floor(blk[1] / 8 + 128.5)
+                wb(c.buf, by * c.pw + bx, v < 0 and 0 or (v > 255 and 255 or v))
+            else
+                idct8(blk, outb)
+                local base = by * 8 * c.pw + bx * 8
+                for y = 0, 7 do
+                    local ro = base + y * c.pw
+                    for x = 0, 7 do
+                        local v = floor(outb[y * 8 + x + 1] + 128.5)
+                        wb(c.buf, ro + x, v < 0 and 0 or (v > 255 and 255 or v))
+                    end
+                end
+            end
+        end
+
+        local function runScan(sc)
+            for _, s in ipairs(sc) do s.c.pred = 0 end
+            bitCnt = 0
+            local ri, mcuCount = restart, 0
+            local function afterMcu(total)
+                mcuCount += 1
+                if ri > 0 and mcuCount % ri == 0 and mcuCount < total then
+                    bitCnt = 0
+                    while bp < len do
+                        local b, b2 = byte(data, bp), byte(data, bp + 1)
+                        if b == 0xFF and b2 and b2 >= 0xD0 and b2 <= 0xD7 then bp += 2; break end
+                        bp += 1
+                    end
+                    for _, s in ipairs(sc) do s.c.pred = 0 end
+                end
+            end
+            if #sc > 1 then
+                local total = mcusX * mcusY
+                for my = 0, mcusY - 1 do
+                    for mx = 0, mcusX - 1 do
+                        for _, s in ipairs(sc) do
+                            local c = s.c
+                            for vy = 0, c.v - 1 do
+                                for hx = 0, c.h - 1 do
+                                    decodeBlock(c, hdc[s.td], hac[s.ta], mx * c.h + hx, my * c.v + vy)
+                                end
+                            end
+                        end
+                        afterMcu(total)
+                    end
+                    imgYield()
+                end
+            else
+                local s = sc[1]
+                local c = s.c
+                local bw = ceil(ceil(width * c.h / Hmax) / 8)
+                local bh = ceil(ceil(height * c.v / Vmax) / 8)
+                local total = bw * bh
+                for by = 0, bh - 1 do
+                    for bx = 0, bw - 1 do
+                        decodeBlock(c, hdc[s.td], hac[s.ta], bx, by)
+                        afterMcu(total)
+                    end
+                    imgYield()
+                end
+            end
+        end
+
+        while pos < len do
+            if byte(data, pos) ~= 0xFF then pos += 1; continue end
+            local m = byte(data, pos + 1)
+            if m == 0xFF then pos += 1; continue end
+            if m == 0xD8 or (m >= 0xD0 and m <= 0xD7) or m == 0x01 or m == 0 then pos += 2; continue end
+            if m == 0xD9 then break end
+            local l = u16(pos + 2)
+            local s0 = pos + 4
+            local sEnd = pos + 2 + l
+            if m == 0xDB then
+                local p = s0
+                while p < sEnd do
+                    local pq = byte(data, p)
+                    local prec, id = bit32.rshift(pq, 4), bit32.band(pq, 15)
+                    p += 1
+                    local t = {}
+                    for k = 1, 64 do
+                        if prec == 0 then t[k] = byte(data, p); p += 1 else t[k] = u16(p); p += 2 end
+                    end
+                    qt[id] = t
+                end
+            elseif m == 0xC0 or m == 0xC1 then
+                height = u16(s0 + 1); width = u16(s0 + 3)
+                local nc = byte(data, s0 + 5)
+                comps = {}
+                for i = 1, nc do
+                    local p = s0 + 6 + (i - 1) * 3
+                    local hv = byte(data, p + 1)
+                    comps[i] = { id = byte(data, p), h = bit32.rshift(hv, 4), v = bit32.band(hv, 15), tq = byte(data, p + 2) }
+                end
+            elseif m == 0xC2 then
+                fail("Progressive JPEG not supported by Lua decoder")
+            elseif m >= 0xC3 and m <= 0xCF and m ~= 0xC4 and m ~= 0xC8 and m ~= 0xCC then
+                fail("Unsupported JPEG type")
+            elseif m == 0xC4 then
+                local p = s0
+                while p < sEnd do
+                    local tcth = byte(data, p); p += 1
+                    local count, total = {}, 0
+                    for i = 1, 16 do count[i] = byte(data, p); p += 1; total += count[i] end
+                    local symbol = {}
+                    for i = 0, total - 1 do symbol[i] = byte(data, p + i) end
+                    p += total
+                    local tbl = { count = count, symbol = symbol }
+                    if bit32.rshift(tcth, 4) == 0 then hdc[bit32.band(tcth, 15)] = tbl else hac[bit32.band(tcth, 15)] = tbl end
+                end
+            elseif m == 0xDD then
+                restart = u16(s0)
+            elseif m == 0xDA then
+                if not comps or width == 0 or height == 0 then fail("Invalid JPEG") end
+                if #comps ~= 1 and #comps ~= 3 then fail("Unsupported JPEG (CMYK / unusual components)") end
+                if not comps[1].buf then
+                    for _, c in ipairs(comps) do Hmax = max(Hmax, c.h); Vmax = max(Vmax, c.v) end
+                    mcusX = ceil(width / (8 * Hmax)); mcusY = ceil(height / (8 * Vmax))
+                    dcOnly = (not fullRes) and width >= 64 and (width / 8 >= (targetW or 0) * 1.5)
+                    for _, c in ipairs(comps) do
+                        c.pw = mcusX * c.h * (dcOnly and 1 or 8)
+                        c.ph = mcusY * c.v * (dcOnly and 1 or 8)
+                        c.buf = buffer.create(c.pw * c.ph)
+                        c.pred = 0
+                    end
+                end
+                local ns = byte(data, s0)
+                local sc = {}
+                for i = 1, ns do
+                    local cid = byte(data, s0 + 1 + (i - 1) * 2)
+                    local tt = byte(data, s0 + 2 + (i - 1) * 2)
+                    local comp
+                    for _, c in ipairs(comps) do if c.id == cid then comp = c end end
+                    if not comp then fail("Invalid JPEG scan") end
+                    sc[i] = { c = comp, td = bit32.rshift(tt, 4), ta = bit32.band(tt, 15) }
+                end
+                bp = sEnd
+                runScan(sc)
+                scans += 1
+                pos = bp
+                continue
+            end
+            pos = sEnd
+        end
+        if scans == 0 or not comps then fail("Invalid JPEG (no image data)") end
+
+        local ow = dcOnly and ceil(width / 8) or width
+        local oh = dcOnly and ceil(height / 8) or height
+        local out = buffer.create(ow * oh * 4)
+        local nc = #comps
+        local c1, c2, c3 = comps[1], comps[2], comps[3]
+        for y = 0, oh - 1 do
+            local r1 = floor(y * c1.v / Vmax) * c1.pw
+            local r2 = c2 and floor(y * c2.v / Vmax) * c2.pw or 0
+            local r3_ = c3 and floor(y * c3.v / Vmax) * c3.pw or 0
+            for x = 0, ow - 1 do
+                local Y = rb(c1.buf, r1 + floor(x * c1.h / Hmax))
+                local R, G, B = Y, Y, Y
+                if nc >= 3 then
+                    local cb = rb(c2.buf, r2 + floor(x * c2.h / Hmax)) - 128
+                    local cr = rb(c3.buf, r3_ + floor(x * c3.h / Hmax)) - 128
+                    R = Y + 1.402 * cr
+                    G = Y - 0.344136 * cb - 0.714136 * cr
+                    B = Y + 1.772 * cb
+                end
+                local o = (y * ow + x) * 4
+                wb(out, o, clamp(floor(R + 0.5), 0, 255))
+                wb(out, o + 1, clamp(floor(G + 0.5), 0, 255))
+                wb(out, o + 2, clamp(floor(B + 0.5), 0, 255))
+                wb(out, o + 3, 255)
+            end
+            if y % 16 == 0 then imgYield() end
+        end
+        return { w = ow, h = oh, buf = out, orient = orient, reduced = dcOnly }
+    end
+
+    -- ---------- EditableImage (rapido; depende del executor) ----------
+    local function decodeEditable(bytes, kind)
+        local AS = game:GetService("AssetService")
+        if not (getcustomasset and writefile) then fail("getcustomasset not available") end
+        if makefolder then pcall(function() makefolder(folderPath .. "images") end) end
+        local fname = folderPath .. "images/_decode_tmp." .. (kind or "png")
+        writefile(fname, bytes)
+        local ei
+        local okC, errC = pcall(function()
+            ei = AS:CreateEditableImageAsync(Content.fromUri(getcustomasset(fname)))
+        end)
+        if not okC or not ei then fail("EditableImage unavailable: " .. tostring(errC)) end
+        local size = ei.Size
+        local w, h = size.X, size.Y
+        local buf
+        pcall(function() buf = ei:ReadPixelsBuffer(Vector2.new(0, 0), size) end)
+        if not buf then
+            local px = ei:ReadPixels(Vector2.new(0, 0), size)
+            buf = buffer.create(w * h * 4)
+            for i = 1, w * h * 4 do
+                wb(buf, i - 1, floor(px[i] * 255 + 0.5))
+                if i % 40000 == 0 then imgYield() end
+            end
+        end
+        pcall(function() ei:Destroy() end)
+        local orient = 1
+        if kind == "jpg" then orient = readJpegOrientation(bytes) end
+        return { w = w, h = h, buf = buf, orient = orient }
+    end
+
+    local function decodeAny(body, kind, url, fullRes)
+        local mode = settings.imgDecoder
+        local errs = {}
+        local function tryLua()
+            if kind == "png" then return decodePNG(body), "Lua PNG" end
+            if kind == "jpg" then
+                local img = decodeJPEG(body, fullRes, settings.imgWidth)
+                return img, img.reduced and "Lua JPEG (1/8 scale)" or "Lua JPEG"
+            end
+            fail("Lua decoder does not support " .. kind)
+        end
+        local function tryEdit() return decodeEditable(body, kind), "EditableImage" end
+        local order = (mode == "Lua" and { tryLua }) or (mode == "Editable" and { tryEdit }) or { tryEdit, tryLua }
+        for _, f in ipairs(order) do
+            local ok, a, b = pcall(f)
+            if ok then return a, b end
+            if tostring(a) == "Cancelled" then fail("Cancelled") end
+            errs[#errs + 1] = tostring(a)
+        end
+        if url and url:find("discord", 1, true) and kind ~= "png" then
+            local okD, img = pcall(function()
+                local purl = url:gsub("cdn%.discordapp%.com", "media.discordapp.net")
+                purl = purl .. (purl:find("?", 1, true) and "&" or "?") .. "format=png"
+                local nb = download(purl)
+                if nb and sniff(nb) == "png" then return decodePNG(nb) end
+                return nil
+            end)
+            if okD and img then return img, "Discord PNG proxy" end
+        end
+        fail(table.concat(errs, " | "))
+    end
+
+    -- ---------- remuestreo (promedio por area, con alfa) ----------
+    local function resampleImage(img, W2, H2, exifO, rotO, d1w, d1h, d2w, d2h)
+        local sw, sh, buf = img.w, img.h, img.buf
+        local direct = (exifO == 1 and rotO == 1)
+        local R, G, B, A = table.create(W2 * H2, 0), table.create(W2 * H2, 0), table.create(W2 * H2, 0), table.create(W2 * H2, 0)
+        for ty = 0, H2 - 1 do
+            local y0, y1 = ty * d2h / H2, (ty + 1) * d2h / H2
+            local ny = clamp(floor(y1 - y0 + 0.5), 1, 6)
+            for tx = 0, W2 - 1 do
+                local x0, x1 = tx * d2w / W2, (tx + 1) * d2w / W2
+                local nx = clamp(floor(x1 - x0 + 0.5), 1, 6)
+                local sr, sg, sb, sa = 0, 0, 0, 0
+                for j = 0, ny - 1 do
+                    local oy = min(d2h - 1, floor(y0 + (j + 0.5) * (y1 - y0) / ny))
+                    for i = 0, nx - 1 do
+                        local ox = min(d2w - 1, floor(x0 + (i + 0.5) * (x1 - x0) / nx))
+                        local sx, sy = ox, oy
+                        if not direct then
+                            local ix, iy = mapOrient(rotO, ox, oy, d1w, d1h)
+                            sx, sy = mapOrient(exifO, ix, iy, sw, sh)
+                        end
+                        local o = (sy * sw + sx) * 4
+                        local a = rb(buf, o + 3)
+                        sa += a
+                        sr += rb(buf, o) * a; sg += rb(buf, o + 1) * a; sb += rb(buf, o + 2) * a
+                    end
+                end
+                local idx = ty * W2 + tx + 1
+                if sa > 0 then
+                    R[idx] = sr / sa / 255; G[idx] = sg / sa / 255; B[idx] = sb / sa / 255
+                    A[idx] = sa / (nx * ny) / 255
+                end
+            end
+            if ty % 8 == 0 then imgYield() end
+        end
+        return R, G, B, A
+    end
+
+    -- ---------- paleta BrickColor ----------
+    local function buildPalette()
+        local preset = settings.imgPalette or "Full"
+        local function passes(c)
+            if preset == "Full" then return true end
+            local h, s, v = Color3.toHSV(c)
+            local hd = h * 360
+            if preset == "Grayscale" then return s < 0.15
+            elseif preset == "Neon" then return (s > 0.55 and v > 0.6) or v > 0.95
+            elseif preset == "Pastel" then return s >= 0.1 and s <= 0.45 and v > 0.65
+            elseif preset == "Dark" then return v < 0.45
+            elseif preset == "Bright" then return v >= 0.65
+            elseif preset == "Warm" then return (hd < 45 or hd > 330) and s > 0.25
+            elseif preset == "Cold" then return hd >= 160 and hd <= 270 and s > 0.25
+            elseif preset == "Red" then return (hd < 20 or hd > 340) and s > 0.3
+            elseif preset == "Green" then return hd >= 70 and hd <= 170 and s > 0.3
+            elseif preset == "Blue" then return hd >= 180 and hd <= 260 and s > 0.3
+            end
+            return true
+        end
+        local pal, seen = {}, {}
+        for _, bc in ipairs(getBrickColorPalette()) do
+            if not seen[bc.Number] then
+                local c = bc.Color
+                if passes(c) then
+                    seen[bc.Number] = true
+                    pal[#pal + 1] = { c.R * 255, c.G * 255, c.B * 255, bc }
+                end
+            end
+        end
+        if #pal == 0 then -- la paleta elegida no tiene colores: fallback a la completa
+            for _, bc in ipairs(getBrickColorPalette()) do
+                if not seen[bc.Number] then
+                    seen[bc.Number] = true
+                    local c = bc.Color
+                    pal[#pal + 1] = { c.R * 255, c.G * 255, c.B * 255, bc }
+                end
+            end
+        end
+        return pal
+    end
+    local function nearest(pal, r, g, b)
+        local best, bd = 1, math.huge
+        for i = 1, #pal do
+            local p = pal[i]
+            local rm = (r + p[1]) * 0.5
+            local dr, dg, db = r - p[1], g - p[2], b - p[3]
+            local d = (2 + rm / 256) * dr * dr + 4 * dg * dg + (2 + (255 - rm) / 256) * db * db
+            if d < bd then bd = d; best = i end
+        end
+        return best
+    end
+
+    -- ---------- procesado: pixeles -> rectangulos de color ----------
+    local function processImage()
+        local img = imgState.img
+        if not img then fail("Load an image first") end
+        local exifO = (settings.imgAutoExif and img.orient) or 1
+        local rotO = ROT_CODE[settings.imgRot] or 1
+        local d1w, d1h = orientDims(exifO, img.w, img.h)
+        local d2w, d2h = orientDims(rotO, d1w, d1h)
+        local W = clamp(floor(settings.imgWidth + 0.5), 1, 1024)
+        local H
+        if settings.imgHeight >= 1 then H = clamp(floor(settings.imgHeight + 0.5), 1, 1024)
+        else H = clamp(floor(d2h * W / d2w + 0.5), 1, 1024) end
+        local n = W * H
+
+        imgProgress("Resampling...", 0.3)
+        local R, G, B, A = resampleImage(img, W, H, exifO, rotO, d1w, d1h, d2w, d2h)
+
+        -- ajustes de color + volteo
+        imgProgress("Adjusting colors...", 0.5)
+        local br, ct, sat = settings.imgBrightness, settings.imgContrast, settings.imgSaturation
+        local gray, fh, fv = settings.imgGray, settings.imgFlipH, settings.imgFlipV
+        local R2, G2, B2, A2 = table.create(n, 0), table.create(n, 0), table.create(n, 0), table.create(n, 0)
+        for y = 0, H - 1 do
+            local sy = fv and (H - 1 - y) or y
+            for x = 0, W - 1 do
+                local sx = fh and (W - 1 - x) or x
+                local si = sy * W + sx + 1
+                local r, g, b = R[si], G[si], B[si]
+                if gray or sat ~= 1 then
+                    local l = 0.299 * r + 0.587 * g + 0.114 * b
+                    if gray then r, g, b = l, l, l
+                    else r = l + (r - l) * sat; g = l + (g - l) * sat; b = l + (b - l) * sat end
+                end
+                r = (r - 0.5) * ct + 0.5 + br
+                g = (g - 0.5) * ct + 0.5 + br
+                b = (b - 0.5) * ct + 0.5 + br
+                local di = y * W + x + 1
+                R2[di] = clamp(r, 0, 1) * 255; G2[di] = clamp(g, 0, 1) * 255; B2[di] = clamp(b, 0, 1) * 255
+                A2[di] = A[si]
+            end
+            if y % 32 == 0 then imgYield() end
+        end
+        R, G, B, A = nil, nil, nil, nil
+
+        -- quitar fondo (color de la esquina superior izquierda)
+        local tol = settings.imgBgTol
+        if tol > 0 then
+            local r0, g0, b0 = R2[1], G2[1], B2[1]
+            local lim = tol * 441.67
+            for i = 1, n do
+                local dr, dg, db = R2[i] - r0, G2[i] - g0, B2[i] - b0
+                if math.sqrt(dr * dr + dg * dg + db * db) <= lim then A2[i] = 0 end
+            end
+        end
+        local cut = settings.imgAlphaCut
+        local function visible(i) local a = A2[i]; return a > 0 and a >= cut end
+
+        -- paleta (limitada a las N mas usadas si hace falta)
+        imgProgress("Quantizing colors...", 0.65)
+        local pal = buildPalette()
+        local maxC = clamp(floor(settings.imgMaxColors), 2, #pal)
+        if maxC < #pal then
+            local cnt, cache = {}, {}
+            for i = 1, n do
+                if visible(i) then
+                    local key = floor(R2[i] / 8) * 1024 + floor(G2[i] / 8) * 32 + floor(B2[i] / 8)
+                    local pi = cache[key]
+                    if not pi then pi = nearest(pal, R2[i], G2[i], B2[i]); cache[key] = pi end
+                    cnt[pi] = (cnt[pi] or 0) + 1
+                end
+                if i % 4000 == 0 then imgYield() end
+            end
+            local order = {}
+            for pi in pairs(cnt) do order[#order + 1] = pi end
+            table.sort(order, function(a, b) return cnt[a] > cnt[b] end)
+            local sub = {}
+            for k = 1, min(maxC, #order) do sub[k] = pal[order[k]] end
+            if #sub > 0 then pal = sub end
+        end
+
+        local grid, bcOf, px = table.create(n, 0), {}, 0
+        local dith = settings.imgDither
+        if dith > 0 then
+            local cr, cg, cb, nr, ng, nb = {}, {}, {}, {}, {}, {}
+            for x = 0, W + 1 do cr[x] = 0; cg[x] = 0; cb[x] = 0 end
+            for y = 0, H - 1 do
+                for x = 0, W + 1 do nr[x] = 0; ng[x] = 0; nb[x] = 0 end
+                for x = 0, W - 1 do
+                    local i = y * W + x + 1
+                    if visible(i) then
+                        local r = clamp(R2[i] + cr[x + 1], 0, 255)
+                        local g = clamp(G2[i] + cg[x + 1], 0, 255)
+                        local b = clamp(B2[i] + cb[x + 1], 0, 255)
+                        local p = pal[nearest(pal, r, g, b)]
+                        grid[i] = p[4].Number; bcOf[p[4].Number] = p[4]; px += 1
+                        local e1, e2, e3 = (r - p[1]) * dith, (g - p[2]) * dith, (b - p[3]) * dith
+                        cr[x + 2] += e1 * 7 / 16; cg[x + 2] += e2 * 7 / 16; cb[x + 2] += e3 * 7 / 16
+                        nr[x] += e1 * 3 / 16; ng[x] += e2 * 3 / 16; nb[x] += e3 * 3 / 16
+                        nr[x + 1] += e1 * 5 / 16; ng[x + 1] += e2 * 5 / 16; nb[x + 1] += e3 * 5 / 16
+                        nr[x + 2] += e1 / 16; ng[x + 2] += e2 / 16; nb[x + 2] += e3 / 16
+                    end
+                end
+                cr, nr = nr, cr; cg, ng = ng, cg; cb, nb = nb, cb
+                if y % 8 == 0 then imgYield() end
+            end
+        else
+            local cache = {}
+            for i = 1, n do
+                if visible(i) then
+                    local key = floor(R2[i] / 4) * 4096 + floor(G2[i] / 4) * 64 + floor(B2[i] / 4)
+                    local p = cache[key]
+                    if not p then p = pal[nearest(pal, R2[i], G2[i], B2[i])]; cache[key] = p end
+                    grid[i] = p[4].Number; bcOf[p[4].Number] = p[4]; px += 1
+                end
+                if i % 4000 == 0 then imgYield() end
+            end
+        end
+
+        -- unir rectangulos del mismo color (greedy)
+        imgProgress("Merging blocks...", 0.85)
+        local rects, used = {}, {}
+        local merge, maxSpan = settings.imgMerge, max(1, floor(settings.imgMaxSpan))
+        for y = 0, H - 1 do
+            for x = 0, W - 1 do
+                local i = y * W + x + 1
+                local c = grid[i]
+                if c ~= 0 and not used[i] then
+                    local w, h = 1, 1
+                    if merge then
+                        while x + w < W and w < maxSpan and grid[i + w] == c and not used[i + w] do w += 1 end
+                        local ext = true
+                        while ext and y + h < H and h < maxSpan do
+                            local base = (y + h) * W + x + 1
+                            for k = 0, w - 1 do
+                                if grid[base + k] ~= c or used[base + k] then ext = false; break end
+                            end
+                            if ext then h += 1 end
+                        end
+                    end
+                    for yy = 0, h - 1 do
+                        local base = (y + yy) * W + x + 1
+                        for xx = 0, w - 1 do used[base + xx] = true end
+                    end
+                    rects[#rects + 1] = { x, y, w, h, c }
+                end
+            end
+            if y % 8 == 0 then imgYield() end
+        end
+        return rects, W, H, bcOf, px
+    end
+
+    -- ---------- rectangulos -> entradas de mapa (mismo formato que el guardado) ----------
+    local function buildEntries()
+        local st = imgState
+        if not st.rects then fail("Nothing processed yet") end
+        local name = settings.imgBlock
+        local tpl = findTemplate(name)
+        if not tpl then fail("Block template not found: " .. tostring(name)) end
+        local pl = basePartList(tpl)
+        if #pl == 0 then fail("Template has no parts") end
+        local pidx = 1
+        for k, p in ipairs(pl) do if p.Name == "ColorPart" then pidx = k; break end end
+        local pname = pl[pidx].Name
+        local W, H = st.W, st.H
+        local ps, depth = settings.imgPixelSize, settings.imgDepth
+
+        local look = cam.CFrame.LookVector
+        local flat
+        if settings.imgSnapYaw then
+            if math.abs(look.X) > math.abs(look.Z) then flat = Vector3.new(look.X > 0 and 1 or -1, 0, 0)
+            else flat = Vector3.new(0, 0, look.Z > 0 and 1 or -1) end
+        else
+            flat = Vector3.new(look.X, 0, look.Z)
+            if flat.Magnitude < 1e-3 then flat = Vector3.new(0, 0, -1) end
+            flat = flat.Unit
+        end
+        local hrp = lp.Character and lp.Character:FindFirstChild("HumanoidRootPart")
+        local origin = hrp and hrp.Position or Vector3.new(0, 5, 0)
+        local frame
+        if settings.imgFloor then
+            local c = origin + flat * (H * ps / 2 + 8) + Vector3.new(0, depth / 2 - 3, 0)
+            frame = CFrame.lookAt(c, c + flat) * CFrame.Angles(-math.pi / 2, 0, 0)
+        else
+            local c = origin + flat * (depth / 2 + 10) + Vector3.new(0, H * ps / 2 - 3, 0)
+            frame = CFrame.lookAt(c, c + flat)
+        end
+
+        local function rd(v) return floor(v * 1000 + 0.5) / 1000 end
+        local mat = settings.imgMaterial
+        local entries = {}
+        local bestK, bestD = 1, math.huge
+        for k, r in ipairs(st.rects) do
+            local rx, ry, rw, rh, num = r[1], r[2], r[3], r[4], r[5]
+            local bc = st.bcOf[num]
+            local cxp, cyp = rx + rw / 2, ry + rh / 2
+            local d2 = (cxp - W / 2) ^ 2 + (cyp - H / 2) ^ 2
+            if d2 < bestD then bestD = d2; bestK = k end
+            local cf = frame * CFrame.new((cxp - W / 2) * ps, (H / 2 - cyp) * ps, 0)
+            local sx, sy, sz = rd(rw * ps), rd(rh * ps), rd(depth)
+            local ox, oy, oz = cf:ToOrientation()
+            entries[k] = {
+                pt = "Model", mn = name, mcf = { cf:GetComponents() }, mbc = bc.Name, mm = mat, mcfg = {},
+                mparts = { { n = pname, i = pidx, s = { sx, sy, sz }, rel = IDENT } },
+                p = { cf.X, cf.Y, cf.Z }, r = { math.deg(ox), math.deg(oy), math.deg(oz) }, s = { sx, sy, sz },
+                c = { bc.Color.R, bc.Color.G, bc.Color.B }, m = mat,
+            }
+            if k % 400 == 0 then imgYield() end
+        end
+        -- el bloque mas cercano al centro va primero (al cargar el mapa guardado, el centro queda sobre el jugador)
+        entries[1], entries[bestK] = entries[bestK], entries[1]
+        return entries
+    end
+
+    -- ================= UI =================
+    local function mk(textKey, pos, size, color)
+        local b = Instance.new("TextButton", ImgContent)
+        b.Position = pos; b.Size = size; b.Text = translate(textKey); b:SetAttribute("TranslationKey", textKey)
+        b.BackgroundColor3 = color; b.TextColor3 = Color3.new(1, 1, 1); b.Font = Enum.Font.GothamBold; b.TextSize = 11
+        Instance.new("UICorner", b).CornerRadius = UDim.new(0, 6)
+        return b
+    end
+
+    local ImgURL = Instance.new("TextBox", ImgContent)
+    ImgURL.Size = UDim2.new(1, 0, 0, 32); ImgURL.BackgroundColor3 = Colors.Dark; ImgURL.TextColor3 = Color3.new(1, 1, 1)
+    ImgURL.PlaceholderText = "Paste image link (png/jpg) or file path"; ImgURL.PlaceholderColor3 = Color3.fromRGB(130, 130, 150)
+    ImgURL.Text = ""; ImgURL.ClearTextOnFocus = false; ImgURL.Font = Enum.Font.Gotham; ImgURL.TextSize = 11
+    ImgURL.TextXAlignment = Enum.TextXAlignment.Left; ImgURL.TextTruncate = Enum.TextTruncate.AtEnd
+    Instance.new("UICorner", ImgURL).CornerRadius = UDim.new(0, 6)
+
+    local LoadBtn = mk("DOWNLOAD IMAGE", UDim2.fromOffset(0, 38), UDim2.new(0.49, 0, 0, 30), Color3.fromRGB(0, 150, 255))
+    local ProcBtn = mk("UPDATE PREVIEW", UDim2.new(0.51, 0, 0, 38), UDim2.new(0.49, 0, 0, 30), Color3.fromRGB(100, 0, 200))
+    local WorldBtn = mk("PREVIEW", UDim2.fromOffset(0, 72), UDim2.new(0.49, 0, 0, 30), Colors.Success)
+    local SaveImgBtn = mk("SAVE AS MAP", UDim2.new(0.51, 0, 0, 72), UDim2.new(0.49, 0, 0, 30), Color3.fromRGB(255, 165, 0))
+
+    local ImgInfo = Instance.new("TextLabel", ImgContent)
+    ImgInfo.Size = UDim2.new(1, 0, 0, 34); ImgInfo.Position = UDim2.fromOffset(0, 106); ImgInfo.BackgroundTransparency = 1
+    ImgInfo.TextColor3 = Color3.fromRGB(200, 200, 200); ImgInfo.Font = Enum.Font.Gotham; ImgInfo.TextSize = 11
+    ImgInfo.TextWrapped = true; ImgInfo.TextXAlignment = Enum.TextXAlignment.Left; ImgInfo.TextYAlignment = Enum.TextYAlignment.Top
+    ImgInfo.Text = "1) Paste link  2) DOWNLOAD IMAGE  3) PREVIEW  4) UPLOAD SERVER"
+
+    local scroll = Instance.new("ScrollingFrame", ImgContent)
+    scroll.Size = UDim2.new(1, 0, 1, -146); scroll.Position = UDim2.fromOffset(0, 146)
+    scroll.BackgroundColor3 = Colors.Dark; scroll.BackgroundTransparency = 0.6; scroll.BorderSizePixel = 0
+    scroll.ScrollBarThickness = 5; scroll.CanvasSize = UDim2.new(0, 0, 0, 0)
+    Instance.new("UICorner", scroll).CornerRadius = UDim.new(0, 6)
+    local inner = Instance.new("Frame", scroll)
+    inner.BackgroundTransparency = 1; inner.Position = UDim2.fromOffset(6, 6); inner.Size = UDim2.new(1, -18, 0, 100)
+
+    -- mini preview 2D
+    local MiniHost = Instance.new("Frame", inner)
+    MiniHost.Size = UDim2.new(1, 0, 0, 150); MiniHost.BackgroundColor3 = Color3.fromRGB(20, 20, 32); MiniHost.BorderSizePixel = 0
+    Instance.new("UICorner", MiniHost).CornerRadius = UDim.new(0, 6)
+    local Mini = Instance.new("Frame", MiniHost)
+    Mini.BackgroundColor3 = Color3.fromRGB(45, 45, 60); Mini.BorderSizePixel = 0; Mini.ClipsDescendants = true
+    Mini.Size = UDim2.fromOffset(0, 0)
+    local MiniNote = Instance.new("TextLabel", MiniHost)
+    MiniNote.Size = UDim2.new(1, 0, 0, 16); MiniNote.Position = UDim2.new(0, 0, 1, -16); MiniNote.BackgroundTransparency = 1
+    MiniNote.TextColor3 = Color3.fromRGB(150, 150, 170); MiniNote.Font = Enum.Font.Gotham; MiniNote.TextSize = 10; MiniNote.Text = ""; MiniNote.ZIndex = 5
+
+    -- mini preview 2D: NUNCA se omite por cantidad de bloques; se dibuja por lotes (async) para no congelar
+    local MINI_BATCH = 300
+    local miniToken = 0
+    local function refreshMini()
+        miniToken += 1
+        local token = miniToken
+        for _, c in ipairs(Mini:GetChildren()) do c:Destroy() end
+        MiniNote.Text = ""
+        local st = imgState
+        if not st.rects then return end
+        local W, H = st.W, st.H
+        local sc = min(140 / W, 130 / H)
+        local mw, mh = W * sc, H * sc
+        Mini.Size = UDim2.fromOffset(mw, mh)
+        Mini.Position = UDim2.new(0.5, -mw / 2, 0.5, -mh / 2 - 6)
+        local rects, bcOf = st.rects, st.bcOf
+        task.spawn(function()
+            for k, r in ipairs(rects) do
+                if token ~= miniToken or not Mini.Parent then return end
+                local f = Instance.new("Frame")
+                f.BorderSizePixel = 0
+                f.BackgroundColor3 = bcOf[r[5]].Color
+                f.Position = UDim2.new(r[1] / W, 0, r[2] / H, 0)
+                f.Size = UDim2.new(r[3] / W, 0, r[4] / H, 0)
+                f.Parent = Mini
+                if k % MINI_BATCH == 0 then imgYield() end
+            end
+            if token == miniToken then MiniNote.Text = #rects .. " blocks" end
+        end)
+    end
+
+    local yy = 158
+    local function T(key, label) createToggle(inner, yy, key, label); yy += 32 end
+    local function S(key, label, a, b, dec) createSlider(inner, yy, key, label, a, b, dec); yy += 32 end
+
+    local function createCycle(labelKey, key, options, suffix)
+        suffix = suffix or ""
+        local lbl = Instance.new("TextLabel", inner)
+        lbl.Size = UDim2.new(0.5, 0, 0, 28); lbl.Position = UDim2.fromOffset(0, yy); lbl.Text = translate(labelKey); lbl:SetAttribute("TranslationKey", labelKey)
+        lbl.TextColor3 = Color3.new(1, 1, 1); lbl.BackgroundTransparency = 1; lbl.Font = Enum.Font.GothamBold; lbl.TextSize = 12; lbl.TextXAlignment = Enum.TextXAlignment.Left
+        local btn = Instance.new("TextButton", inner)
+        btn.Size = UDim2.new(0.45, 0, 0, 28); btn.Position = UDim2.new(0.55, 0, 0, yy); btn.BackgroundColor3 = Colors.Dark
+        btn.TextColor3 = Color3.new(1, 1, 1); btn.Font = Enum.Font.GothamBold; btn.TextSize = 11
+        Instance.new("UICorner", btn).CornerRadius = UDim.new(0, 6)
+        local function refresh() btn.Text = tostring(settings[key]) .. suffix end
+        refresh()
+        cycleRefreshers[#cycleRefreshers + 1] = refresh
+        btn.MouseButton1Click:Connect(function()
+            local idx = 0
+            for i, o in ipairs(options) do if o == settings[key] then idx = i end end
+            settings[key] = options[(idx % #options) + 1]
+            refresh()
+        end)
+        yy += 32
+    end
+
+    local function createText(labelKey, key)
+        local lbl = Instance.new("TextLabel", inner)
+        lbl.Size = UDim2.new(0.5, 0, 0, 28); lbl.Position = UDim2.fromOffset(0, yy); lbl.Text = translate(labelKey); lbl:SetAttribute("TranslationKey", labelKey)
+        lbl.TextColor3 = Color3.new(1, 1, 1); lbl.BackgroundTransparency = 1; lbl.Font = Enum.Font.GothamBold; lbl.TextSize = 12; lbl.TextXAlignment = Enum.TextXAlignment.Left
+        local box = Instance.new("TextBox", inner)
+        box.Size = UDim2.new(0.45, 0, 0, 28); box.Position = UDim2.new(0.55, 0, 0, yy); box.BackgroundColor3 = Colors.Dark
+        box.TextColor3 = Color3.new(1, 1, 1); box.Font = Enum.Font.Gotham; box.TextSize = 11; box.ClearTextOnFocus = false
+        Instance.new("UICorner", box).CornerRadius = UDim.new(0, 6)
+        local function refresh() box.Text = tostring(settings[key]) end
+        refresh()
+        cycleRefreshers[#cycleRefreshers + 1] = refresh
+        box.FocusLost:Connect(function()
+            local t = box.Text:match("^%s*(.-)%s*$")
+            if t ~= "" then settings[key] = t end
+            refresh()
+        end)
+        yy += 32
+    end
+
+    S("imgWidth", "Width (blocks)", 4, 512, 0)
+    S("imgHeight", "Height (0=auto)", 0, 512, 0)
+    S("imgPixelSize", "Block size (studs)", 0.1, 16, 2)
+    S("imgDepth", "Thickness (studs)", 0.1, 16, 2)
+    T("imgFloor", "Place on floor")
+    T("imgSnapYaw", "Snap to 90 deg")
+    S("imgMaxColors", "Max colors", 2, 128, 0)
+    S("imgDither", "Dithering", 0, 1, 2)
+    T("imgMerge", "Merge same colors")
+    S("imgMaxSpan", "Max merge size", 1, 512, 0)
+    S("imgBrightness", "Brightness", -1, 1, 2)
+    S("imgContrast", "Contrast", 0, 3, 2)
+    S("imgSaturation", "Saturation", 0, 3, 2)
+    T("imgGray", "Grayscale")
+    S("imgAlphaCut", "Alpha cutoff", 0, 1, 2)
+    S("imgBgTol", "Remove background", 0, 1, 2)
+    T("imgFlipH", "Flip horizontal")
+    T("imgFlipV", "Flip vertical")
+    createCycle("Rotate (deg)", "imgRot", { 0, 90, 180, 270 })
+    T("imgAutoExif", "Auto EXIF rotate")
+    createCycle("Material", "imgMaterial", { "SmoothPlastic", "Plastic", "Neon", "Concrete", "Brick", "Wood", "WoodPlanks", "Metal", "Glass", "Fabric", "Marble", "Granite", "Slate", "Ice", "ForceField" })
+    createText("Block name", "imgBlock")
+    createCycle("Decoder", "imgDecoder", { "Auto", "Lua", "Editable" })
+    createCycle("Palette", "imgPalette", { "Full", "Bright", "Neon", "Pastel", "Grayscale", "Dark", "Warm", "Cold", "Red", "Green", "Blue" })
+    T("imgSaveCopy", "Save local copy")
+
+    -- boton al final del panel: reinicia SOLO los ajustes de Image to Blocks
+    local function resetImageSettings()
+        for k, v in pairs(DEFAULTS) do
+            if string.sub(k, 1, 3) == "img" then settings[k] = v end
+        end
+        for _, t in ipairs(toggleButtons) do
+            if string.sub(t.key, 1, 3) == "img" then
+                t.btn.Text = settings[t.key] and translate("ON") or translate("OFF")
+                t.btn.BackgroundColor3 = settings[t.key] and Colors.Success or Colors.Accent
+            end
+        end
+        for k, setter in pairs(sliderSetters) do
+            if string.sub(k, 1, 3) == "img" then setter(settings[k]) end
+        end
+        for _, f in ipairs(cycleRefreshers) do f() end
+        ImgInfo.Text = translate("Reset image settings") .. " OK"
+        task.spawn(showNotification, translate("Reset image settings"), 2, Colors.Success)
+    end
+    local ResetImgBtn = Instance.new("TextButton", inner)
+    ResetImgBtn.Position = UDim2.fromOffset(0, yy); ResetImgBtn.Size = UDim2.new(1, 0, 0, 30)
+    ResetImgBtn.Text = translate("Reset image settings"); ResetImgBtn:SetAttribute("TranslationKey", "Reset image settings")
+    ResetImgBtn.BackgroundColor3 = Color3.fromRGB(200, 150, 50); ResetImgBtn.TextColor3 = Color3.new(1, 1, 1)
+    ResetImgBtn.Font = Enum.Font.GothamBold; ResetImgBtn.TextSize = 11
+    Instance.new("UICorner", ResetImgBtn).CornerRadius = UDim.new(0, 6)
+    ResetImgBtn.MouseButton1Click:Connect(resetImageSettings)
+    yy += 36
+
+    inner.Size = UDim2.new(1, -18, 0, yy + 4)
+    scroll.CanvasSize = UDim2.new(0, 0, 0, yy + 16)
+
+    -- ---------- acciones ----------
+    local function imgRun(label, fn)
+        if imgBusy then showNotification("Image task running", 2, Colors.Accent); return end
+        if uploading then showNotification("Upload in progress", 2, Colors.Accent); return end
+        imgBusy = true; uploadCancelFlag = false
+        task.spawn(function()
+            imgProgress(label, 0.02)
+            local ok, err = pcall(fn)
+            imgBusy = false
+            ProgressFrame.Visible = false
+            if not ok then
+                local msg = tostring(err)
+                if msg == "Cancelled" then
+                    ImgInfo.Text = "Cancelled"
+                    showNotification("Cancelled", 2, Colors.Accent)
+                else
+                    ImgInfo.Text = "Error: " .. msg
+                    warn("PBMMS image error: " .. msg)
+                    showNotification("Image error: " .. msg:sub(1, 120), 5, Colors.Accent)
+                end
+            end
+        end)
+    end
+
+    local function processCore()
+        local img = imgState.img
+        -- si se cargo reducido (1/8) y ahora se pide mas ancho, recargar a resolucion completa
+        if img and img.reduced and settings.imgWidth > img.w and imgState.body then
+            imgProgress("Re-decoding at full resolution...", 0.1)
+            local full, how = decodeAny(imgState.body, imgState.kind, imgState.url, true)
+            imgState.img = full; imgState.how = how
+            imgState.srcInfo = "Loaded " .. full.w .. "x" .. full.h .. " (" .. imgState.kind .. ", " .. how .. ")"
+        end
+        local rects, W, H, bcOf, px = processImage()
+        imgState.rects, imgState.W, imgState.H, imgState.bcOf, imgState.px = rects, W, H, bcOf, px
+        imgProgress("Drawing preview...", 0.95)
+        refreshMini()
+        ImgInfo.Text = (imgState.srcInfo or "") .. "\n" .. W .. "x" .. H .. " px -> " .. #rects .. " blocks (" .. px .. " painted px)"
+    end
+
+    LoadBtn.MouseButton1Click:Connect(function()
+        imgRun("Downloading...", function()
+            local url = ImgURL.Text:match("^%s*(.-)%s*$")
+            if url == "" then fail("Paste an image link or file path first") end
+            local body
+            local isHttp = url:match("^https?://") ~= nil
+            if isHttp then
+                local b, e = download(url)
+                if not b then fail(e) end
+                body = b
+            else
+                if not (isfile and isfile(url)) then fail("File not found: " .. url) end
+                body = readfile(url)
+            end
+            local kind = sniff(body)
+            if not kind then fail("Not an image (expired Discord link? copy a fresh one)") end
+            imgProgress("Decoding " .. kind .. " (" .. floor(#body / 1024) .. " KB)...", 0.2)
+            local img, how = decodeAny(body, kind, isHttp and url or nil, false)
+            imgState.img, imgState.body, imgState.kind, imgState.url, imgState.how = img, body, kind, isHttp and url or nil, how
+            imgState.srcInfo = "Loaded " .. img.w .. "x" .. img.h .. " (" .. kind .. ", " .. how .. ")"
+            imgState.rects = nil
+            if isHttp and settings.imgSaveCopy and writefile then
+                pcall(function()
+                    if makefolder then makefolder(folderPath .. "images") end
+                    local path = folderPath .. "images/img_" .. os.time() .. "." .. kind
+                    writefile(path, body)
+                    task.spawn(showNotification, "Local copy: " .. path, 3, Colors.Success)
+                end)
+            end
+            processCore()
+        end)
+    end)
+
+    ProcBtn.MouseButton1Click:Connect(function()
+        imgRun("Processing...", function()
+            if not imgState.img then fail("Load an image first") end
+            processCore()
+        end)
+    end)
+
+    WorldBtn.MouseButton1Click:Connect(function()
+        imgRun("Building preview...", function()
+            if not imgState.img then fail("Load an image first") end
+            if not imgState.rects then processCore() end
+            local data = buildEntries()
+            imgProgress("Creating " .. #data .. " preview blocks...", 0.9)
+            local ok, msg = startPreview(data, Vector3.zero)
+            if not ok then fail(msg) end
+            showNotification(msg .. " | press UPLOAD SERVER to build it", 4, Colors.Success)
+            if #data > 5000 then task.spawn(showNotification, "Large build (" .. #data .. " blocks): consider fewer colors / bigger merge", 5, Colors.Accent) end
+        end)
+    end)
+
+    SaveImgBtn.MouseButton1Click:Connect(function()
+        if not imgState.rects then showNotification("Load and process an image first", 2, Colors.Accent); return end
+        openFileManager("SAVE", "Image1", function(name)
+            imgRun("Saving map...", function()
+                local data = buildEntries()
+                saveFile(name, data, "Saved image map: " .. name .. " (" .. #data .. " blocks)")
+            end)
+        end)
+    end)
+
+    ImageBtn.MouseButton1Click:Connect(function() PanelImage.Visible = not PanelImage.Visible end)
+end
+__imgModule()
+end
 
 -- ================= UPLOAD v6 (UN SOLO handler) =================
 -- Sin esperas fijas: el bloque nuevo se detecta por ChildAdded + posicion, con timeout corto y reintento.
@@ -2069,3 +3509,19 @@ UploadBtn.MouseButton1Click:Connect(function()
         uploading = false
     end)
 end)
+
+
+-- ================= Z-ORDER DE PANELES =================
+-- Settings por encima de todos; Image to Blocks por encima de Credits; File Manager sigue encima de Image (para guardar)
+local function setPanelDepth(panel, z)
+    if not panel then return end
+    panel.ZIndex = z
+    for _, d in ipairs(panel:GetDescendants()) do
+        if d:IsA("GuiObject") then d.ZIndex = z + math.max(d.ZIndex, 0) end
+    end
+end
+setPanelDepth(PanelCredits, 110)
+setPanelDepth(PanelNotif, 115)
+setPanelDepth(PanelImage, 120)
+setPanelDepth(PanelExplorer, 140)
+setPanelDepth(PanelSettings, 150)
